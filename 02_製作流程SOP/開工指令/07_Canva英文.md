@@ -23,7 +23,8 @@
 4. 05_素材/{集}_…/_v4大畫布/{EP}_Canva媒體ID.json；EN01 的做法見 04_腳本庫/_英文版/EN01-A-11-Anuta-v1.md 表頭的 Canva 列
 
 要做：
-- **先看副本頁數**（search-designs 的 page_count）。≥ 100 頁的設計連接器開不了 transaction，也沒辦法在原地移頁，改走**精簡稿**：
+- **先看副本頁數**（search-designs 的 page_count）。≥ 100 頁的設計連接器開不了 transaction（改不了字），改走**精簡稿**：
+  0. 建精簡稿之前先對頁名：read-design（副本，fields＝["presenter_notes"]，page_indices＝Page sequence 表「Canva page」欄的頁號；不用開 transaction，100 頁以上也讀得到），每頁備註第一行要等於表的「Chinese page name」。對不上就**不要建精簡稿**（建了也是錯的頁），改讀中文原稿同樣幾頁：中文原稿也對不上＝中文設計的頁序有問題（A-23 發生過：工作稿併回時整段倒序），回報「中文原稿頁序不對」和你看到的頁名順序，不要推測成別的原因；只有副本對不上＝副本不是從做完的中文設計複製的，請 Kim 重新複製
   1. 用 merge-designs（type＝create_new_design，title＝「{設計名}（精簡）」），一個 insert_pages：source 是那份副本，page_numbers 只列 Page sequence 表「Canva page」欄有的頁，照表的順序。這是另開一份新設計，不刪頁、不動原副本
   2. 對精簡稿開 transaction，拿每頁備註裡的中文頁名對 Page sequence 表的「Chinese page name」，頁數與順序都要一致。對不上就停下來回報（表示副本的頁序跟中文設計不同），不要硬做。備註或秒數沒帶過來的話，備註照表重寫，秒數列進收尾清單
   3. 之後全部在精簡稿上做。它的頁號就是表的列序，直接填進 Now 欄；裡面沒有不用的頁，所以不用移頁，Kim 也不用刪尾頁
