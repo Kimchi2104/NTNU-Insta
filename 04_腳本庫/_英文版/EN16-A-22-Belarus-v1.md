@@ -6,7 +6,7 @@
 | Publish | **2027-02-24 (Wed) 21:00 Taiwan time**: EN16 in `06_發布月曆/節目表_萬國星空_英文版.csv` |
 | Length | **78 s**, 13 beats, ~165 words on screen (no voice-over; text over light music) |
 | Story | One story only: **the Big Dipper is a cart, and Elijah drives it**. In Belarus the Pole Star is the Nail and the Big Dipper turns around it as Voz, the Cart. After Christianity arrived the cart got a driver, the prophet Elijah, who went up to heaven by a chariot of fire; summer thunder is Elijah driving. His feast is in early August; some think the driver was once the thunder god Perun. Other peoples saw a cart there too. Ends with a sky-watching tip for the Cart |
-| Canva | Not made yet. Copy of the Chinese design `A-22 白俄羅斯` (DAHWtHGx6gg), to be named `EN16 A-22 白俄羅斯` (card 07). Page numbers below are the Chinese design's numbers (= Chinese 製作表 page + 1; page 1 = cover, 100 = end card with the follow CTA; the design is full at 100 pages, so there is no separate follow page). |
+| Canva | **Placed 2026-11-28** in the slim design `EN16 A-22 白俄羅斯（精簡）` (DAHcOVbtS0A, 34 pages: the 32 kept pages in order = the `Now` column, plus the follow-us page (copy p102) and the credits page (copy p103) as pages 33–34). Built with merge-designs from the 103-page copy `EN16 A-22 白俄羅斯` (DAHZrYC_6Ks), which can be deleted. Originally: copy of the Chinese design `A-22 白俄羅斯` (DAHWtHGx6gg), card 07. Page numbers below are the Chinese design's numbers (= Chinese 製作表 page + 1; page 1 = cover, 100 = end card with the follow CTA; the design is full at 100 pages, so there is no separate follow page). |
 | Opening line | *One sky. Belarusian farmers saw — a cart in the stars.* |
 | Reading speed | ≤ 2.5 words/sec on every page (max 2.4: E06; = words in Text ÷ seconds on screen, headline not counted; cover excluded, as in EN01–EN05) |
 
@@ -36,38 +36,38 @@
 
 | Canva page | Now | Chinese page name | Sec to next | Note |
 |---|---|---|---|---|
-| 1 | | 開場字卡 | 3 | Cover: text block replaced with English; EN · EP16 tag |
-| 2 | | 鏡頭01開始 | 2 | E02 |
-| 3 | | 鏡頭01-中1 | 1 | E02 |
-| 4 | | 鏡頭01-中2 | 1 | E02 |
-| 5 | | 鏡頭01-中3 | 1 | E02 |
-| 6 | | 鏡頭01結束＝鏡頭02開始 | 2 | E02; then straight to 10 (pages 7–9, the map diagram, removed; 6 and 9 are the same frame) |
-| 10 | | 鏡頭03-中1 | 2 | E03 |
-| 11 | | 鏡頭03-中2 | 1 | E03 |
-| 12 | | 鏡頭03-中3 | 1 | E03 |
-| 13 | | 鏡頭03結束＝鏡頭04開始 | 2 | E03; labels Hvozdz／釘子 → Hvozdz／the Nail; cross-culture tags 蒙古「金樁」／薩米 → drop (not in the English) |
-| 14 | | 鏡頭04-中1 | 2 | E04 |
-| 15 | | 鏡頭04-中2 | 1 | E04 |
-| 16 | | 鏡頭04-中3 | 1 | E04 |
-| 17 | | 鏡頭04-中4 | 1 | E04 |
-| 18 | | 鏡頭04-中5 | 2 | E04 |
-| 19 | | 鏡頭04結束＝鏡頭05開始 | 2 | E04; labels Voz 大車／Maly voz 小車 → Voz, the Cart／Maly voz, the Small Cart |
-| 20 | | 鏡頭05-中1 | 2 | E05 |
-| 21 | | 鏡頭05-中2 | 1 | E05 |
-| 22 | | 鏡頭05-中3 | 2 | E05 |
-| 23 | | 鏡頭05-中4 | 2 | E06 |
-| 24 | | 鏡頭05-中5 | 2 | E06 |
-| 25 | | 鏡頭05結束 | 3 | E06; then straight to 27 (page 26, the 2 Kings verse diagram, removed: E06 carries the verse; 25 and 27 are the same frame) |
-| 27 | | 鏡頭05-概念圖收＝鏡頭06開始 | 6 | E07; lines amber → red; label Illioŭ voz／以利亞的車 → Illioŭ voz／Elijah’s cart |
-| 28 | | 鏡頭06-概念圖1 | 3 | diagram → English (`_概念圖/en/C-A22-03_雷聲車輪_車輪層_透明.png`); E08 headline |
-| 29 | | 鏡頭06-概念圖2 | 3 | + `C-A22-03_雷聲車輪_閃電層_透明.png` (English); E08 headline |
-| 30 | | 鏡頭06-概念圖收＝鏡頭07開始 | 5 | diagram fades; E09; then straight to 34 (pages 31–33, the farmer's-calendar diagram, removed; 30 and 34 are the same frame) |
-| 34 | | 鏡頭07-概念圖收＝鏡頭08開始 | 5 | E10 |
-| 35 | | 鏡頭08-中1 | 4 | E11; cross-culture labels 北歐 Karlvagn 男人的車／羅馬尼亞 Carul Mare 大車／中國「斗為帝車」 → Norse Karlvagn, the Man’s Chariot／Romanian Carul Mare, the Big Cart／China: the Sky Emperor’s chariot |
-| 36 | | 鏡頭08-中2 | 4 | E11 |
-| 37 | | 鏡頭08-中3 | 2 | E12 |
-| 38 | | 鏡頭08結束 | 3 | E12; then Match & Move straight to 100 (pages 39–99, Orion's mowers and rake through the Taipei viewing cards, removed; 38 and 100 are both the north disk) |
-| 100 | | 鏡頭18開始（端卡） | 6 | E13; the H-元宵 thumbnail half goes (EN15 aired before EN16); keep the follow CTA |
+| 1 | 1 | 開場字卡 | 3 | Cover: text block replaced with English; EN · EP16 tag |
+| 2 | 2 | 鏡頭01開始 | 2 | E02 |
+| 3 | 3 | 鏡頭01-中1 | 1 | E02 |
+| 4 | 4 | 鏡頭01-中2 | 1 | E02 |
+| 5 | 5 | 鏡頭01-中3 | 1 | E02 |
+| 6 | 6 | 鏡頭01結束＝鏡頭02開始 | 2 | E02; then straight to 10 (pages 7–9, the map diagram, removed; 6 and 9 are the same frame) |
+| 10 | 7 | 鏡頭03-中1 | 2 | E03 |
+| 11 | 8 | 鏡頭03-中2 | 1 | E03 |
+| 12 | 9 | 鏡頭03-中3 | 1 | E03 |
+| 13 | 10 | 鏡頭03結束＝鏡頭04開始 | 2 | E03; labels Hvozdz／釘子 → Hvozdz／the Nail; cross-culture tags 蒙古「金樁」／薩米 → drop (not in the English) |
+| 14 | 11 | 鏡頭04-中1 | 2 | E04 |
+| 15 | 12 | 鏡頭04-中2 | 1 | E04 |
+| 16 | 13 | 鏡頭04-中3 | 1 | E04 |
+| 17 | 14 | 鏡頭04-中4 | 1 | E04 |
+| 18 | 15 | 鏡頭04-中5 | 2 | E04 |
+| 19 | 16 | 鏡頭04結束＝鏡頭05開始 | 2 | E04; labels Voz 大車／Maly voz 小車 → Voz, the Cart／Maly voz, the Small Cart |
+| 20 | 17 | 鏡頭05-中1 | 2 | E05 |
+| 21 | 18 | 鏡頭05-中2 | 1 | E05 |
+| 22 | 19 | 鏡頭05-中3 | 2 | E05 |
+| 23 | 20 | 鏡頭05-中4 | 2 | E06 |
+| 24 | 21 | 鏡頭05-中5 | 2 | E06 |
+| 25 | 22 | 鏡頭05結束 | 3 | E06; then straight to 27 (page 26, the 2 Kings verse diagram, removed: E06 carries the verse; 25 and 27 are the same frame) |
+| 27 | 23 | 鏡頭05-概念圖收＝鏡頭06開始 | 6 | E07; lines amber → red; label Illioŭ voz／以利亞的車 → Illioŭ voz／Elijah’s cart |
+| 28 | 24 | 鏡頭06-概念圖1 | 3 | diagram → English (`_概念圖/en/C-A22-03_雷聲車輪_車輪層_透明.png`); E08 headline |
+| 29 | 25 | 鏡頭06-概念圖2 | 3 | + `C-A22-03_雷聲車輪_閃電層_透明.png` (English); E08 headline |
+| 30 | 26 | 鏡頭06-概念圖收＝鏡頭07開始 | 5 | diagram fades; E09; then straight to 34 (pages 31–33, the farmer's-calendar diagram, removed; 30 and 34 are the same frame) |
+| 34 | 27 | 鏡頭07-概念圖收＝鏡頭08開始 | 5 | E10 |
+| 35 | 28 | 鏡頭08-中1 | 4 | E11; cross-culture labels 北歐 Karlvagn 男人的車／羅馬尼亞 Carul Mare 大車／中國「斗為帝車」 → Norse Karlvagn, the Man’s Chariot／Romanian Carul Mare, the Big Cart／China: the Sky Emperor’s chariot |
+| 36 | 29 | 鏡頭08-中2 | 4 | E11 |
+| 37 | 30 | 鏡頭08-中3 | 2 | E12 |
+| 38 | 31 | 鏡頭08結束 | 3 | E12; then Match & Move straight to 100 (pages 39–99, Orion's mowers and rake through the Taipei viewing cards, removed; 38 and 100 are both the north disk) |
+| 100 | 32 | 鏡頭18開始（端卡） | 6 | E13; the H-元宵 thumbnail half goes (EN15 aired before EN16); keep the follow CTA |
 
 Total 78 s.
 
