@@ -6,7 +6,7 @@
 | Publish | **2027-03-24 (Wed) 21:00 Taiwan time**: EN20 in `06_發布月曆/節目表_萬國星空_英文版.csv` (Chinese A-26 airs 3/19) |
 | Length | **83 s** (including the 3 s follow page), 15 beats, ~138 words of body text plus headlines (no voice-over; text over light music) |
 | Story | One story only: **the sky as a sailor's compass**. Bugis crews know which star rises or sets over which island; the Widow (Alpha Centauri + Hadar) marks the way to Bima, seen from Balobaloang at dusk in late July; next to her the Southern Cross is a lame house; at 5° S the Pole Star never shows, so north is the Big Dipper, the ship; Altair, the Eastern Star, rises almost due east. Close: the Ship in our own March sky, and next week's Mandar see a fishing net there |
-| Canva | Copy of `A-26 布吉斯` → `EN20 A-26 布吉斯` (card 07). Page numbers below are the Chinese design's numbers (= Chinese 製作表 page + 1; page 1 = cover). The Chinese design has no separate end-card / follow pages: shot 16 (pages 93–99, the Ship fading into Mandar's net) already carries 下集見, so E14 and E15 replace that text. Skipped middle pages (“-中n”) are simply unused: Canva's Match & Move interpolates the same path. English diagrams: `05_素材/A-26_布吉斯/_概念圖/en/` (same file names as the Chinese layers). |
+| Canva | **Done (2026-11-28), final design = slim file `EN20 A-26 布吉斯（精簡）` (`DAHcPAWZULM`, 22 pages, page n = row n of the Page sequence table below; Now = n); the 102-page copy `DAHZrdQwuDY` can be deleted.** Copy of `A-26 布吉斯` → `EN20 A-26 布吉斯` (card 07). Page numbers below are the Chinese design's numbers (= Chinese 製作表 page + 1; page 1 = cover). The Chinese design has no separate end-card / follow pages: shot 16 (pages 93–99, the Ship fading into Mandar's net) already carries 下集見, so E14 and E15 replace that text. Skipped middle pages (“-中n”) are simply unused: Canva's Match & Move interpolates the same path. English diagrams: `05_素材/A-26_布吉斯/_概念圖/en/` (same file names as the Chinese layers). |
 | Opening line | *One sky. Bugis sailors saw — a compass.* (= the Chinese 統一開頭 「布吉斯水手看見——一座羅盤」) |
 | Reading speed | ≤ 2.5 words/sec on every page (max 2.36; = words in Text ÷ seconds that text is on screen, headline not counted; cover excluded as in EN01) |
 
@@ -38,28 +38,28 @@
 
 | Canva page | Now | Chinese page name | Sec to next | Note |
 |---|---|---|---|---|
-| 1 | | 開場字卡 | 3 | Cover: text block replaced with English; EN · EP20 tag |
-| 2 | | 鏡頭01開始 | 2 | E02; **delete** the last-episode labels (Guirá Nhandu／上集：圖皮的美洲鴕) and the rhea lines: international viewers have not seen A-25 |
-| 7 | | 鏡頭01結束＝鏡頭02開始 | 3 | E02 (pages 3–6 removed: the rotation runs 2 → 7 in one Match & Move) |
-| 8 | | 鏡頭02-概念圖1 | 2.5 | map, English (`_概念圖/en/C-A26-01_航線地圖_地圖層`); E03 headline |
-| 9 | | 鏡頭02-概念圖2 | 3 | + English `航線層`; E03 headline |
-| 10 | | 鏡頭02-概念圖收＝鏡頭03開始 | 5.5 | diagram fades; E04 |
-| 11 | | 鏡頭03-概念圖1 | 2.5 | compass, English (`C-A26-02_星羅盤_港口層`); E05 headline |
-| 12 | | 鏡頭03-概念圖2 | 3.5 | + English `星路層`; E05 headline |
-| 13 | | 鏡頭03-概念圖收＝鏡頭04開始 | 4.5 | diagram fades; E06 |
-| 19 | | 鏡頭04結束＝鏡頭05開始 | 5 | E06 + E07; label bintoéng balué (pages 14–18 removed) |
-| 23 | | 鏡頭05結束＝鏡頭06開始 | 6 | E08; labels 寡婦 → the Widow; 往 Bima 港 184.5° → to the port of Bima 184.5° (pages 20–22 removed) |
-| 26 | | 鏡頭07-中1 | 2.5 | E09; labels 瘸腿的房子 → the lame house; 山羊（煤袋） → the goat (Coalsack) (pages 24–25, the distance diagram, removed) |
-| 30 | | 鏡頭07結束 | 5 | E09; labels as page 26 |
-| 31 | | 鏡頭08開始 | 4 | **hard cut (no transition)** to the north disk; E10 |
-| 34 | | 鏡頭08-中3 | 2.5 | E10; labels 船星（北斗） → the ship (Big Dipper); ↓ 北極星：地平線下 5° → ↓ Pole Star: 5° below the horizon |
-| 37 | | 鏡頭08結束＝鏡頭09開始 | 6 | E11; labels as page 34 |
-| 44 | | 鏡頭10開始 | 3 | **hard cut** to the long chart (pages 38–43, the Mandar Widow and the Magellanic Clouds, removed); E12 |
-| 47 | | 鏡頭10結束＝鏡頭11開始 | 3.5 | E12; labels 東方的星 → the Eastern Star; 正東 → due east; 牛郎星從東偏北 9° 升起 → Altair rises 9° north of east |
-| 71 | | 鏡頭14開始 | 7 | **hard cut** to the north disk (Taipei view); E13; label 船星（北斗） → the ship (Big Dipper) |
-| 93 | | 鏡頭16開始 | 3 | E14; label 船星 → the ship |
-| 96 | | 鏡頭16-中3 | 3 | E14; label 曼達爾：漁網（下集） → Mandar: the fishing-net star (next week) |
-| 99 | | 鏡頭16結束 | 3 | E15; labels as page 96 |
+| 1 | 1 | 開場字卡 | 3 | Cover: text block replaced with English; EN · EP20 tag |
+| 2 | 2 | 鏡頭01開始 | 2 | E02; **delete** the last-episode labels (Guirá Nhandu／上集：圖皮的美洲鴕) and the rhea lines: international viewers have not seen A-25 |
+| 7 | 3 | 鏡頭01結束＝鏡頭02開始 | 3 | E02 (pages 3–6 removed: the rotation runs 2 → 7 in one Match & Move) |
+| 8 | 4 | 鏡頭02-概念圖1 | 2.5 | map, English (`_概念圖/en/C-A26-01_航線地圖_地圖層`); E03 headline |
+| 9 | 5 | 鏡頭02-概念圖2 | 3 | + English `航線層`; E03 headline |
+| 10 | 6 | 鏡頭02-概念圖收＝鏡頭03開始 | 5.5 | diagram fades; E04 |
+| 11 | 7 | 鏡頭03-概念圖1 | 2.5 | compass, English (`C-A26-02_星羅盤_港口層`); E05 headline |
+| 12 | 8 | 鏡頭03-概念圖2 | 3.5 | + English `星路層`; E05 headline |
+| 13 | 9 | 鏡頭03-概念圖收＝鏡頭04開始 | 4.5 | diagram fades; E06 |
+| 19 | 10 | 鏡頭04結束＝鏡頭05開始 | 5 | E06 + E07; label bintoéng balué (pages 14–18 removed) |
+| 23 | 11 | 鏡頭05結束＝鏡頭06開始 | 6 | E08; labels 寡婦 → the Widow; 往 Bima 港 184.5° → to the port of Bima 184.5° (pages 20–22 removed) |
+| 26 | 12 | 鏡頭07-中1 | 2.5 | E09; labels 瘸腿的房子 → the lame house; 山羊（煤袋） → the goat (Coalsack) (pages 24–25, the distance diagram, removed) |
+| 30 | 13 | 鏡頭07結束 | 5 | E09; labels as page 26 |
+| 31 | 14 | 鏡頭08開始 | 4 | **hard cut (no transition)** to the north disk; E10 |
+| 34 | 15 | 鏡頭08-中3 | 2.5 | E10; labels 船星（北斗） → the ship (Big Dipper); ↓ 北極星：地平線下 5° → ↓ Pole Star: 5° below the horizon |
+| 37 | 16 | 鏡頭08結束＝鏡頭09開始 | 6 | E11; labels as page 34 |
+| 44 | 17 | 鏡頭10開始 | 3 | **hard cut** to the long chart (pages 38–43, the Mandar Widow and the Magellanic Clouds, removed); E12 |
+| 47 | 18 | 鏡頭10結束＝鏡頭11開始 | 3.5 | E12; labels 東方的星 → the Eastern Star; 正東 → due east; 牛郎星從東偏北 9° 升起 → Altair rises 9° north of east |
+| 71 | 19 | 鏡頭14開始 | 7 | **hard cut** to the north disk (Taipei view); E13; label 船星（北斗） → the ship (Big Dipper) |
+| 93 | 20 | 鏡頭16開始 | 3 | E14; label 船星 → the ship |
+| 96 | 21 | 鏡頭16-中3 | 3 | E14; label 曼達爾：漁網（下集） → Mandar: the fishing-net star (next week) |
+| 99 | 22 | 鏡頭16結束 | 3 | E15; labels as page 96 |
 
 Total 83 s (including the 3 s follow page).
 
