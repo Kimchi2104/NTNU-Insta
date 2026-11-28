@@ -54,5 +54,37 @@
   "id": "DAHWtJZqfYs",
   "title": "C-02 地有四遊"
  },
- "_note": "../C-01_論天三家/… 為 C-01 已上傳的論天三家四層（開場回顧沿用）"
+ "_note": "../C-01_論天三家/… 為 C-01 已上傳的論天三家四層（開場回顧沿用）",
+ "en": {
+  "design_id": "DAHZrQFYHko",
+  "design_title": "EN43 C-02 地有四遊",
+  "commit": "4aaf209d80552fdc961ead0c6a026462b24eee1d",
+  "concept": {
+   "地有四游/題辭層": "MAHcPDrTpKc",
+   "地有四游/框層": "MAHcPETLwUU",
+   "地有四游/站位層": "MAHcPBkfuR4",
+   "地有四游/地塊俯視層": "MAHcPPfQ9Ak",
+   "地有四游/地塊側視層": "MAHcPLf7X0E",
+   "地有四游/冬至層": "MAHcPLjQinw",
+   "地有四游/夏至層": "MAHcPJ5q34k",
+   "地有四游/春秋分層": "MAHcPFCDgb0",
+   "地有四游/軌跡層": "MAHcPCps8QI",
+   "舟行不覺/恆動層": "MAHcPFu0aeM",
+   "舟行不覺/題辭層": "MAHcPEpTJZ8",
+   "舟行不覺/水層": "MAHcPI03jVI",
+   "舟行不覺/船層": "MAHcPPkMNTQ",
+   "舟行不覺/閉牖層": "MAHcPJyJauU",
+   "舟行不覺/人層": "MAHcPH50rz8",
+   "舟行不覺/行進層": "MAHcPL0ziaw",
+   "兩種視角/分隔層": "MAHcPLqEg-Q",
+   "兩種視角/艙外層": "MAHcPLPqt2s",
+   "兩種視角/艙內層": "MAHcPE1rhCs",
+   "兩種視角/結論層": "MAHcPPeMB2A",
+   "時間軸/題辭層": "MAHcPK6r_fI",
+   "時間軸/軸層": "MAHcPHqn8kE",
+   "時間軸/間隔層": "MAHcPHd4QrY",
+   "時間軸/差異層": "MAHcPPONtbU",
+   "時間軸/相同層": "MAHcPMl-rrg"
+  }
+ }
 }
