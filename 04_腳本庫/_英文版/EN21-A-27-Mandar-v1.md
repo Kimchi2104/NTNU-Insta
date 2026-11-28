@@ -38,22 +38,22 @@
 
 | Canva page | Now | Chinese page name | Sec to next | Note |
 |---|---|---|---|---|
-| 1 | | 開場字卡 | 3 | Cover: text block replaced with English; second line = the schedule’s hook; EN · EP21 tag |
-| 2 | | 鏡頭01開始 | 3 | E02; the Chinese text card on 2–3 is removed; label 上集：布吉斯的船 → Bugis: ship |
-| 3 | | 鏡頭01結束＝鏡頭02開始 | 4 | E02; the Bugis ship fades, the Mandar boat line stays |
-| 4 | | 鏡頭02-概念圖1 | 4 | diagram, English (`_概念圖/en/C-A27-01_曼達爾的海_地圖層_透明.png`, map layer only); E03 headline only; then straight to 7 (pages 5–6, the route and monsoon layers, removed) |
-| 7 | | 鏡頭02-概念圖收＝鏡頭03開始 | 7 | map fades; E04 |
-| 9 | | 鏡頭03-概念圖收 | 7 | E05 (page 8, the Chinese bibliography card, removed; 7 and 9 are the same frame); then the disc moves to 20 (pages 10–19, the southern sky, removed) |
-| 20 | | 鏡頭07開始 | 5 | E06; labels bintoéng kappala'é／布吉斯：船 → Bugis: ship; balu Mandara'／布吉斯：曼達爾的寡婦 → Bugis: the Mandar Widow |
-| 21 | | 鏡頭07結束＝鏡頭08開始 | 8 | E07; labels 曼達爾：船 → Mandar: boat; 天龍座 → Draco; 牧夫座 θ → θ Boötis |
-| 22 | | 鏡頭08結束 | 6 | E08; labels Bittoéng Panjala／漁網星 → the fishing-net star; 漁夫 → fishermen; 漁具 → fishing gear (×2) |
-| 24 | | 鏡頭08-概念圖收 | 9 | E09; labels as 22 (page 23, the Chinese calendar overlay, removed; 22 and 24 are the same frame) |
-| 36 | | 鏡頭10-概念圖收＝鏡頭11開始 | 6 | **hard cut** (pages 25–35, the transition to the long map, the Pleiades, the Milky Way dragon and Venus, removed); E10; the dragon highlight is just background here, no label |
-| 38 | | 鏡頭11-概念圖收＝鏡頭12開始 | 8 | E11 (page 37, the Chinese two-maps card, removed; 36 and 38 are the same frame) |
-| 45 | | 鏡頭13開始 | 8 | **hard cut** (pages 39–44, the Karama diagram and the transition, removed); E12; labels: remove 天樞 44°／天璇 47° (Taipei altitudes); Bittoéng Panjala／台北 20:00・漁網星 → the fishing-net star. The horizon is Taipei’s; at 40° N the Dipper is higher (~65°), so the image only understates it |
-| 48 | | 鏡頭13-概念圖收＝鏡頭13b開始 | 5 | E13 (pages 46–47, the Chinese same-moment diagram, removed; 45 and 48 are the same frame); then straight to 53 (pages 49–52, the Taiwan look-up card and the next-episode Dipper, removed) |
-| 53 | | 端卡（下集見） | 3 | E14 |
-| 54 | | 追蹤頁 | 3 | E15 |
+| 1 | 1 | 開場字卡 | 3 | Cover: text block replaced with English; second line = the schedule’s hook; EN · EP21 tag |
+| 2 | 2 | 鏡頭01開始 | 3 | E02; the Chinese text card on 2–3 is removed; label 上集：布吉斯的船 → Bugis: ship |
+| 3 | 3 | 鏡頭01結束＝鏡頭02開始 | 4 | E02; the Bugis ship fades, the Mandar boat line stays |
+| 4 | 4 | 鏡頭02-概念圖1 | 4 | diagram, English (`_概念圖/en/C-A27-01_曼達爾的海_地圖層_透明.png`, map layer only); E03 headline only; then straight to 7 (pages 5–6, the route and monsoon layers, removed) |
+| 7 | 5 | 鏡頭02-概念圖收＝鏡頭03開始 | 7 | map fades; E04 |
+| 9 | 6 | 鏡頭03-概念圖收 | 7 | E05 (page 8, the Chinese bibliography card, removed; 7 and 9 are the same frame); then the disc moves to 20 (pages 10–19, the southern sky, removed) |
+| 20 | 7 | 鏡頭07開始 | 5 | E06; labels bintoéng kappala'é／布吉斯：船 → Bugis: ship; balu Mandara'／布吉斯：曼達爾的寡婦 → Bugis: the Mandar Widow |
+| 21 | 8 | 鏡頭07結束＝鏡頭08開始 | 8 | E07; labels 曼達爾：船 → Mandar: boat; 天龍座 → Draco; 牧夫座 θ → θ Boötis |
+| 22 | 9 | 鏡頭08結束 | 6 | E08; labels Bittoéng Panjala／漁網星 → the fishing-net star; 漁夫 → fishermen; 漁具 → fishing gear (×2) |
+| 24 | 10 | 鏡頭08-概念圖收 | 9 | E09; labels as 22 (page 23, the Chinese calendar overlay, removed; 22 and 24 are the same frame) |
+| 36 | 11 | 鏡頭10-概念圖收＝鏡頭11開始 | 6 | **hard cut** (pages 25–35, the transition to the long map, the Pleiades, the Milky Way dragon and Venus, removed); E10; the dragon highlight is just background here, no label |
+| 38 | 12 | 鏡頭11-概念圖收＝鏡頭12開始 | 8 | E11 (page 37, the Chinese two-maps card, removed; 36 and 38 are the same frame) |
+| 45 | 13 | 鏡頭13開始 | 8 | **hard cut** (pages 39–44, the Karama diagram and the transition, removed); E12; labels: remove 天樞 44°／天璇 47° (Taipei altitudes); Bittoéng Panjala／台北 20:00・漁網星 → the fishing-net star. The horizon is Taipei’s; at 40° N the Dipper is higher (~65°), so the image only understates it |
+| 48 | 14 | 鏡頭13-概念圖收＝鏡頭13b開始 | 5 | E13 (pages 46–47, the Chinese same-moment diagram, removed; 45 and 48 are the same frame); then straight to 53 (pages 49–52, the Taiwan look-up card and the next-episode Dipper, removed) |
+| 53 | 15 | 端卡（下集見） | 3 | E14 |
+| 54 | 16 | 追蹤頁 | 3 | E15 |
 
 Total 89 s (E15 included).
 
@@ -135,4 +135,4 @@ Not adopted:
 - E09 (⚪) “… is near, along with a fish called bambang.”: it adds a word (22 ÷ 9 = 2.44, up from 2.33) and drops “appears” (= 「也會出現」); the attribution “Old fishermen say:” already covers both clauses.
 - Quote punctuation / spelling (⚪): the series keeps international spelling (“neighbours”, “recognised”) as EN01–EN20; quote-final punctuation is not changed.
 
-Canva: no English blocks yet in `A-27_Canva媒體ID.json`, nothing to replace.
+Canva: placed 2026-11-28 in `EN21 A-27 曼達爾` (DAHZrfHSICE): the 16 kept pages now sit in order as Canva pages 1–16 (the "Now" column); pages 17–55 are unused, delete them in grid view. English map uploaded as asset MAHcPYswz8M (`A-27_Canva媒體ID.json` → `en`).
