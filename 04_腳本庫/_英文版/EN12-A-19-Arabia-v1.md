@@ -6,7 +6,7 @@
 | Publish | **2027-02-03 (Wed) 21:00 Taiwan time**: EN12 in `06_發布月曆/節目表_萬國星空_英文版.csv` (five days after the Chinese episode) |
 | Length | **84 s**, 16 beats, ~157 words on screen (no voice-over; text over light music) |
 | Story | One story only: **the desert zoo**: 100-plus old Arabic constellations, many of them animals; the biggest is a lion, whose tail sent gazelles leaping (the three hoofprints are Alula, Tania, Talitha); the biggest family is the ostriches (two males, chicks, mothers, a nest with eggs; Azha = a miscopied “ostrich nest”), and two summer flocks drinking from the Milky Way. Ends on the extinct Arabian ostrich. The Suhail (Canopus) half of the Chinese episode is left out. |
-| Canva | Not made yet. Copy of the Chinese design `A-19 古阿拉伯` (DAHWtAeRIgo), to be named `EN12 A-19 古阿拉伯` (card 07). Page numbers below are the Chinese design’s numbers (= Chinese 製作表 page + 1; page 1 = cover, 47 = next-episode card, 48 = follow page, as in `A-19_補頁清單.md`). |
+| Canva | **Placed 2026-11-28** in `EN12 A-19 前伊斯蘭阿拉伯` (DAHZrReCQk0, a 49-page copy of the Chinese design, edited in place): English text, English diagram (`en/C-A19-02`) and translated labels on the 20 kept pages, which now sit in order as Canva pages 1–20 (the `Now` column), plus the credits page as page 21; pages 22–49 are unused — delete them in grid view. Page numbers elsewhere in this file and in the speaker notes are the original numbers (= Chinese 製作表 page + 1) (= Chinese 製作表 page + 1; page 1 = cover, 47 = next-episode card, 48 = follow page, as in `A-19_補頁清單.md`). |
 | Opening line | *One sky. The ancient Arabs saw — a desert zoo.* |
 | Reading speed | ≤ 2.5 words/sec on every page (max 2.4; = words in Text ÷ seconds that text is on screen, headline not counted; cover excluded as in EN01) |
 
@@ -21,7 +21,7 @@
 | E03 | 9 | 7, 8 | bottom | Over 20 kinds of animals | Of 100-plus constellations, many are animals: gazelles, oryx, wolves, hyenas, camels, wild donkeys, eagles, ravens… | 1.7 |
 | E04 | 5 | 9, 10 | bottom | The biggest: a lion | It sprawls from Gemini all the way to Virgo. | 1.8 |
 | E05 | 6 | 11 | bottom | The gazelles’ three hoofprints | Legend says its tail struck the ground, and the gazelles leapt in fright. | 2.2 |
-| E06 | 7 | 12 | bottom | | Three star pairs below the Great Bear: the hoofprints. Alula, Tania, Talitha — first, second, third leap. | 2.3 |
+| E06 | 7 | 12 | top | | Three star pairs below the Great Bear: the hoofprints. Alula, Tania, Talitha — first, second, third leap. | 2.3 |
 | E07 | 7 | 13 | top | A whole family of ostriches | Fomalhaut and Diphda are two male ostriches, al-Ẓalīmān. The faint stars between them are the chicks. | 2.3 |
 | E08 | 4 | 14 | top | | Cetus holds a few mother ostriches. | 1.5 |
 | E09 | 5 | 15 | bottom | | Next door, in Eridanus: a nest, with eggs and even eggshells. | 2.2 |
@@ -39,26 +39,26 @@
 
 | Canva page | Now | Chinese page name | Sec to next | Note |
 |---|---|---|---|---|
-| 1 | | 開場字卡 | 3 | Cover: text block replaced with English; text = E01 (the series opening line); the schedule’s hook (“Ostriches, gazelles, hyenas — a desert zoo overhead.”) is the Caption’s first line, not on the cover; EN · EP12 tag |
-| 2 | | 鏡頭01開始 | 4 | E02; Sirius close-up (label 天狼星 → Sirius); the Chinese 字卡 is removed |
-| 3 | | 鏡頭01結束＝鏡頭02開始 | 4 | E02; then Match & Move straight to page 7 (pages 4–6, the C-A19-01 diagram, are unused) |
-| 7 | | 鏡頭03開始 | 6 | E03; animal lines (amber) |
-| 8 | | 鏡頭03結束 | 3 | E03 |
-| 9 | | 鏡頭04A開始 | 3 | E04; label 獅子 → the Lion |
-| 10 | | 鏡頭04A結束 | 2 | E04 |
-| 11 | | 鏡頭04B開始 | 6 | E05 |
-| 12 | | 鏡頭04B結束 | 7 | E06; labels 第一跳／第二跳／第三跳 → first leap／second leap／third leap |
-| 13 | | 鏡頭05開始 | 7 | **hard cut (no transition)**, as in the Chinese; E07; labels → male ostrich (Fomalhaut)／male ostrich (Diphda)／the chicks |
-| 14 | | 鏡頭05結束＝鏡頭06開始 | 4 | E08; label 鴕鳥媽媽 → mother ostriches |
-| 15 | | 鏡頭06-中1 | 5 | E09; label 鴕鳥窩 → ostrich nest |
-| 16 | | 鏡頭06結束 | 6 | E10; Azha close-up |
-| 17 | | 鏡頭06-概念圖1 | 3 | diagram, English version (`_概念圖/en/C-A19-02_抄錯一個字母_原字層`); E11 headline only |
-| 18 | | 鏡頭06-概念圖2 | 3 | + `en/…_抄錯層`; E11 headline only |
-| 19 | | 鏡頭06-概念圖收 | 2 | diagram fades; no text |
-| 20 | | 鏡頭07開始 | 7 | **hard cut (no transition)**; E13; labels → ostriches going to drink／ostriches heading back; the corner note 夏天的星空 → the summer sky |
-| 21 | | 鏡頭07結束 | 6 | E14; then hard cut to 47 |
-| 47 | | 端卡（下集見） | 3 | E15 |
-| 48 | | 追蹤頁 | — | E16 |
+| 1 | 1 | 開場字卡 | 3 | Cover: text block replaced with English; text = E01 (the series opening line); the schedule’s hook (“Ostriches, gazelles, hyenas — a desert zoo overhead.”) is the Caption’s first line, not on the cover; EN · EP12 tag |
+| 2 | 2 | 鏡頭01開始 | 4 | E02; Sirius close-up (label 天狼星 → Sirius); the Chinese 字卡 is removed |
+| 3 | 3 | 鏡頭01結束＝鏡頭02開始 | 4 | E02; then Match & Move straight to page 7 (pages 4–6, the C-A19-01 diagram, are unused) |
+| 7 | 4 | 鏡頭03開始 | 6 | E03; animal lines (amber) |
+| 8 | 5 | 鏡頭03結束 | 3 | E03 |
+| 9 | 6 | 鏡頭04A開始 | 3 | E04; label 獅子 → the Lion |
+| 10 | 7 | 鏡頭04A結束 | 2 | E04 |
+| 11 | 8 | 鏡頭04B開始 | 6 | E05 |
+| 12 | 9 | 鏡頭04B結束 | 7 | E06; labels 第一跳／第二跳／第三跳 → first leap／second leap／third leap |
+| 13 | 10 | 鏡頭05開始 | 7 | **hard cut (no transition)**, as in the Chinese; E07; labels → male ostrich (Fomalhaut)／male ostrich (Diphda)／the chicks |
+| 14 | 11 | 鏡頭05結束＝鏡頭06開始 | 4 | E08; label 鴕鳥媽媽 → mother ostriches |
+| 15 | 12 | 鏡頭06-中1 | 5 | E09; label 鴕鳥窩 → ostrich nest |
+| 16 | 13 | 鏡頭06結束 | 6 | E10; Azha close-up |
+| 17 | 14 | 鏡頭06-概念圖1 | 3 | diagram, English version (`_概念圖/en/C-A19-02_抄錯一個字母_原字層`); E11 headline only |
+| 18 | 15 | 鏡頭06-概念圖2 | 3 | + `en/…_抄錯層`; E11 headline only |
+| 19 | 16 | 鏡頭06-概念圖收 | 2 | diagram fades; no text |
+| 20 | 17 | 鏡頭07開始 | 7 | **hard cut (no transition)**; E13; labels → ostriches going to drink／ostriches heading back; the corner note 夏天的星空 → the summer sky |
+| 21 | 18 | 鏡頭07結束 | 6 | E14; then hard cut to 47 |
+| 47 | 19 | 端卡（下集見） | 3 | E15 |
+| 48 | 20 | 追蹤頁 | — | E16 |
 
 Total 84 s (the follow page is not counted, as in EN03).
 
