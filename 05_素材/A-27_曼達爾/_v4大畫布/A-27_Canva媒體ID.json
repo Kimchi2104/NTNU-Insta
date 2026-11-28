@@ -54,5 +54,13 @@
     "C-A27-07_同一刻兩個地方_台北層_透明.png": "MAHa-N84CwY",
     "C-A27-07_同一刻兩個地方_蘇拉威西層_透明.png": "MAHa-EH4KbA",
     "C-A27-08_今晚抬頭看_圖卡.png": "MAHa-HpDBhY"
+  },
+  "en": {
+    "design_id": "DAHZrfHSICE",
+    "design_title": "EN21 A-27 曼達爾",
+    "commit": "fb48482e8fb731385edf6a4d70b40578348fd769",
+    "concept": {
+      "C-A27-01_曼達爾的海_地圖層_透明.png": "MAHcPYswz8M"
+    }
   }
 }
