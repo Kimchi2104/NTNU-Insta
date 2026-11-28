@@ -62,5 +62,19 @@
     "原設計(130頁，不可再編輯)": "DAHWtZgyF8M",
     "98頁工作檔": "DAHazNNLQgc",
     "封面與尾頁工作檔": "DAHazNPg4ho"
+  },
+  "en": {
+    "design_id": "DAHcPAWZULM",
+    "design_title": "EN20 A-26 布吉斯（精簡）",
+    "source_design_id": "DAHZrdQwuDY",
+    "commit": "7fda63bf2986ae170f09683a47a5942960fe0221",
+    "pages": 22,
+    "concept": {
+      "C-A26-01_地圖層_en": "MAHcPEX0eQk",
+      "C-A26-01_航線層_en": "MAHcPDuCM7k",
+      "C-A26-02_港口層_en": "MAHcPBmYbwE",
+      "C-A26-02_星路層_en": "MAHcPOCYhbs"
+    },
+    "備註": "精簡稿：22頁＝Page sequence 表列序，無待刪頁；原副本 DAHZrdQwuDY（102頁）可刪。英文地圖已改 west: Malay Peninsula、拿掉新加坡。第2、3頁刪掉上集美洲鴕連線層（南盤L14）。"
   }
 }
