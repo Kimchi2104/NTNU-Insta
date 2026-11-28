@@ -6,7 +6,7 @@
 | Publish | **2027-03-14 (Sun) 21:00 Taiwan time** — EN42 in `06_發布月曆/節目表_萬國星空_英文版.csv` (academic special, usable any time of year; moved up to a spring Sunday) |
 | Length | **89 s** to the end card (+ follow page), 17 beats, ~207 words on screen (no voice-over; text over light music) |
 | Story | One story only: **what shape is the sky?** Three answers argued over for about 800 years — an umbrella, an egg, or no shell at all — and the one that lost is the one closest to today. |
-| Canva | Copy of `C-01 天論三家` → `EN42 C-01 天論三家`. **C-01 page numbers = the numbers in `_canva/C-01_逐頁製作表.md` as written** (that table already counts the opening page as p1, so no +1); 下集見 = 48, 追蹤 = 49, 參考文獻 = 50 (check against the design when copying: the table has 46 content pages, p2–47). Every content page is a concept diagram (1080 × 1080 square at Y 420–1500): swap in the English layers from `05_素材/C-01_論天三家/_概念圖/en/` (same sub-folders and file names as the Chinese layers). Text goes **only in the strip under the square** (`bottom` = X 110, Y 1505, W 860, 40 px, ≤ 3 lines) — nothing over the diagram; no headlines on content pages, because each English diagram carries its own title. |
+| Canva | `EN42 C-01 天論三家` (DAHZrd7a_uo), a copy of the Chinese design. **Placed 2026-11-28**: English cover, English diagram layers and English strip text on the 24 kept content pages, which now sit in order as Canva pages 1–27 with the cover (the "Now" column below); pages 28–51 are unused — delete them in grid view. Page numbers in "Canva page", "On pages" and the speaker notes are the numbers in the copy before moving (**p22 and later are +1 versus `_canva/C-01_逐頁製作表.md`**, because the Chinese design has two 七衡 pages at 13–14); 下集見 = 49, 追蹤 = 50, 鳴謝 (credits) = 51. Every content page is a concept diagram (1080 × 1080 square at Y 420–1500): English layers from `05_素材/C-01_論天三家/_概念圖/en/`. Text goes **only in the strip under the square** (`bottom` = X 110, Y 1505, W 860, 40 px, ≤ 3 lines) — nothing over the diagram; no headlines on content pages, because each English diagram carries its own title. |
 | Opening line | *One sky. Ancient China argued over its shape.* |
 | Reading speed | ≤ 2.5 words/sec on every beat (max 2.5 on E10, E11; = words in Text ÷ seconds that text is on screen, headline not counted) |
 
@@ -20,52 +20,52 @@
 | E02 | 5 | 2 | bottom | | From the Han dynasty to the Tang: about 800 years of debate. | 2.4 |
 | E03 | 6 | 3, 4, 5 | bottom | | Three schools: an umbrella, an egg, or no shell at all? | 1.8 |
 | E04 | 6 | 6, 7 | bottom | | Early Gaitian: sky like an open canopy, earth like a square chessboard. | 2.0 |
-| E05 | 6 | 22, 23 | bottom | | The sun rises east, sets west. How? An ant on a millstone. | 2.0 |
-| E06 | 7 | 24, 25, 26, 27 | bottom | | The stone turns left, fast. The ant crawls right, slowly — and is carried left anyway. | 2.3 |
-| E07 | 7 | 28, 29 | bottom | | Huntian, in a text attributed to Zhang Heng: the sky is an egg, the earth its yolk. | 2.4 |
-| E08 | 4.5 | 30 | bottom | | Water inside and out — and the earth floats on it. | 2.4 |
-| E09 | 5 | 36 | bottom | | This sphere could be built as an instrument and used for calendars. | 2.4 |
-| E10 | 4 | 37 | bottom | | Cai Yong: Gaitian “often wrong”; Huntian “close to the truth”. | 2.5 |
-| E11 | 4 | 38 | bottom | | The third, and boldest: Xuanye. Its books are long lost. | 2.5 |
-| E12 | 5.5 | 39 | bottom | | One account survives: the sky has no substance, high and far, without end. | 2.4 |
-| E13 | 8 | 43, 44 | bottom | | Sun, moon and stars float in empty space, pushed by qi. Planets speed up, slow down, turn back. | 2.3 |
-| E14 | 6 | 45 | bottom | | No instruments, no calendars. Cai Yong: “no method handed down”. | 1.7 |
-| E15 | 8 | 46 | bottom | | Its qi isn’t modern physics. Yet it broke the hard shell — closest of the three to today’s universe. | 2.4 |
-| E16 | 3 | 48 | endcard | Next Wednesday | Tupi-Guarani: a sky written down in 1614. | 2.3 |
-| E17 | 3 | 49 | endcard | | Follow for a new sky every week. | 2.3 |
+| E05 | 6 | 23, 24 | bottom | | The sun rises east, sets west. How? An ant on a millstone. | 2.0 |
+| E06 | 7 | 25, 26, 27, 28 | bottom | | The stone turns left, fast. The ant crawls right, slowly — and is carried left anyway. | 2.3 |
+| E07 | 7 | 29, 30 | bottom | | Huntian, in a text attributed to Zhang Heng: the sky is an egg, the earth its yolk. | 2.4 |
+| E08 | 4.5 | 31 | bottom | | Water inside and out — and the earth floats on it. | 2.4 |
+| E09 | 5 | 37 | bottom | | This sphere could be built as an instrument and used for calendars. | 2.4 |
+| E10 | 4 | 38 | bottom | | Cai Yong: Gaitian “often wrong”; Huntian “close to the truth”. | 2.5 |
+| E11 | 4 | 39 | bottom | | The third, and boldest: Xuanye. Its books are long lost. | 2.5 |
+| E12 | 5.5 | 40 | bottom | | One account survives: the sky has no substance, high and far, without end. | 2.4 |
+| E13 | 8 | 44, 45 | bottom | | Sun, moon and stars float in empty space, pushed by qi. Planets speed up, slow down, turn back. | 2.3 |
+| E14 | 6 | 46 | bottom | | No instruments, no calendars. Cai Yong: “no method handed down”. | 1.7 |
+| E15 | 8 | 47 | bottom | | Its qi isn’t modern physics. Yet it broke the hard shell — closest of the three to today’s universe. | 2.4 |
+| E16 | 3 | 49 | endcard | Next Wednesday | Tupi-Guarani: A Sky Written Down in 1614 / He wrote down 28 star names. Then: “I’ll skip the rest.” *(next episode by publish date = EN19: its English title + schedule hook; 21 words, so about 8 s are needed at 2.5 w/s — set p49 longer or trim the hook)* | 7.0 |
+| E17 | 3 | 50 | endcard | | Follow for a new sky every week. | 2.3 |
 
 ## Page sequence (what the editor sets in Canva)
 
-`Canva page` = the page number in the Chinese design (= `C-01_逐頁製作表.md`, no +1 for this episode). Pages not listed are unused: 8–21, 31–35, 40–42, 47, 50. Transitions are Match & Move unless marked.
+`Canva page` = the page number in the copy `EN42 C-01 天論三家` (51 pages; **p22 and later are +1 versus `C-01_逐頁製作表.md`** because the Chinese design has two 七衡 pages at 13–14); `Now` = page number after the unused pages were moved to the end (kept pages are now 1–27). Pages not listed are unused: 8–22, 32–36, 41–43, 48 (credits p51 kept as the last page). Transitions are Match & Move unless marked.
 
 | Canva page | Now | Chinese page name | Sec to next | Note |
 |---|---|---|---|---|
-| 1 | | 開頭頁 | 4 | Cover: text block replaced with English; EN · EP42 tag |
-| 2 | | 鏡頭02-論天三家 | 5 | E02; English `_三家並置/論天三家_題辭層` |
-| 3 | | 鏡頭03-＋蓋天 | 1.5 | E03; ＋`論天三家_蓋天層` |
-| 4 | | 鏡頭03-＋渾天 | 1.5 | E03; ＋`論天三家_渾天層` |
-| 5 | | 鏡頭03-＋宣夜 | 3 | E03; ＋`論天三家_宣夜層` |
-| 6 | | 鏡頭04-蓋天兩版 | 1.5 | E04; English `蓋天說/蓋天兩版_題辭層` |
-| 7 | | 鏡頭04-＋第一版 | 4.5 | E04; ＋`蓋天兩版_第一版層` (umbrella + chessboard). Pages 8–21 removed: Zengzi's corners, version 2, side view, seven paths, gnomon |
-| 22 | | 鏡頭12-蟻行磨石 | 3 | E05; English `蓋天說/蟻行磨石_題辭層`＋`磨盤層` |
-| 23 | | 鏡頭12-＋螞蟻 | 3 | E05; ＋`蟻層` |
-| 24 | | 鏡頭13-＋旋向 | 1 | E06; ＋`旋向層` |
-| 25 | | 鏡頭13-轉1 | 2 | E06; millstone −45°, ant −30° (as Chinese) |
-| 26 | | 鏡頭13-轉2 | 2 | E06; −90° / −60° |
-| 27 | | 鏡頭13-轉3 | 2 | E06; −135° / −90° |
-| 28 | | 鏡頭14-天球 | 3.5 | E07; English `渾天說/天球_題辭層`＋`天球層` |
-| 29 | | 鏡頭14-＋地 | 3.5 | E07; ＋`天球_地層` (“Earth = the yolk”) |
-| 30 | | 鏡頭15-＋載水而浮 | 4.5 | E08; ＋`天球_載水而浮層`. Pages 31–35 removed (pole, equator, ecliptic, 28 mansions, half seen / half hidden) |
-| 36 | | 鏡頭17-蔡邕評蓋天 | 5 | E09; English `_三家並置` four layers ＋`評_出處層`＋`評_蓋天層` (“Tested: often wrong”) |
-| 37 | | 鏡頭17-＋評渾天 | 4 | E10; ＋`評_渾天層` (“Close to the truth”) |
-| 38 | | 鏡頭18-宣夜 | 4 | E11; `宣夜說/宣夜_氣_第1–3層`＋`眾星層` full-bleed (no text in these layers; English files are identical) |
-| 39 | | 鏡頭18-＋題辭 | 5.5 | E12; ＋English `宣夜_題辭層`. Pages 40–42 removed (why the sky looks blue) |
-| 43 | | 鏡頭20-日月五星 | 4 | E13; ＋English `宣夜_日月五星層`＋`宣夜_題辭2層` (Sun, Moon, Jupiter, Mars, Saturn, Venus, Mercury) |
-| 44 | | 鏡頭20-飄移 | 4 | E13; qi layers drift (as Chinese) |
-| 45 | | 鏡頭21-三家評語 | 6 | E14; English `_三家並置` all comment layers ＋`評_宣夜層` (“No method handed down”) |
-| 46 | | 鏡頭21-＋宣夜高亮 | 8 | E15; ＋`論天三家_宣夜高亮層`. Page 47 (Chinese comparison card, all Chinese text) removed |
-| 48 | | 下集見 | 3 | E16 |
-| 49 | | 追蹤我們 | — | E17 |
+| 1 | 1 | 開頭頁 | 4 | Cover: text block replaced with English; EN · EP42 tag |
+| 2 | 2 | 鏡頭02-論天三家 | 5 | E02; English `_三家並置/論天三家_題辭層` |
+| 3 | 3 | 鏡頭03-＋蓋天 | 1.5 | E03; ＋`論天三家_蓋天層` |
+| 4 | 4 | 鏡頭03-＋渾天 | 1.5 | E03; ＋`論天三家_渾天層` |
+| 5 | 5 | 鏡頭03-＋宣夜 | 3 | E03; ＋`論天三家_宣夜層` |
+| 6 | 6 | 鏡頭04-蓋天兩版 | 1.5 | E04; English `蓋天說/蓋天兩版_題辭層` |
+| 7 | 7 | 鏡頭04-＋第一版 | 4.5 | E04; ＋`蓋天兩版_第一版層` (umbrella + chessboard). Pages 8–21 removed: Zengzi's corners, version 2, side view, seven paths, gnomon |
+| 23 | 8 | 鏡頭12-蟻行磨石 | 3 | E05; English `蓋天說/蟻行磨石_題辭層`＋`磨盤層` |
+| 24 | 9 | 鏡頭12-＋螞蟻 | 3 | E05; ＋`蟻層` |
+| 25 | 10 | 鏡頭13-＋旋向 | 1 | E06; ＋`旋向層` |
+| 26 | 11 | 鏡頭13-轉1 | 2 | E06; millstone −45°, ant −30° (as Chinese) |
+| 27 | 12 | 鏡頭13-轉2 | 2 | E06; −90° / −60° |
+| 28 | 13 | 鏡頭13-轉3 | 2 | E06; −135° / −90° |
+| 29 | 14 | 鏡頭14-天球 | 3.5 | E07; English `渾天說/天球_題辭層`＋`天球層` |
+| 30 | 15 | 鏡頭14-＋地 | 3.5 | E07; ＋`天球_地層` (“Earth = the yolk”) |
+| 31 | 16 | 鏡頭15-＋載水而浮 | 4.5 | E08; ＋`天球_載水而浮層`. Pages 32–36 removed (pole, equator, ecliptic, 28 mansions, half seen / half hidden) |
+| 37 | 17 | 鏡頭17-蔡邕評蓋天 | 5 | E09; English `_三家並置` four layers ＋`評_出處層`＋`評_蓋天層` (“Tested: often wrong”) |
+| 38 | 18 | 鏡頭17-＋評渾天 | 4 | E10; ＋`評_渾天層` (“Close to the truth”) |
+| 39 | 19 | 鏡頭18-宣夜 | 4 | E11; `宣夜說/宣夜_氣_第1–3層`＋`眾星層` full-bleed (no text in these layers; English files are identical) |
+| 40 | 20 | 鏡頭18-＋題辭 | 5.5 | E12; ＋English `宣夜_題辭層`. Pages 41–43 removed (why the sky looks blue) |
+| 44 | 21 | 鏡頭20-日月五星 | 4 | E13; ＋English `宣夜_日月五星層`＋`宣夜_題辭2層` (Sun, Moon, Jupiter, Mars, Saturn, Venus, Mercury) |
+| 45 | 22 | 鏡頭20-飄移 | 4 | E13; qi layers drift (as Chinese) |
+| 46 | 23 | 鏡頭21-三家評語 | 6 | E14; English `_三家並置` all comment layers ＋`評_宣夜層` (“No method handed down”) |
+| 47 | 24 | 鏡頭21-＋宣夜高亮 | 8 | E15; ＋`論天三家_宣夜高亮層`. Page 48 (Chinese comparison card, all Chinese text) removed |
+| 49 | 25 | 下集見 | 3 | E16 (title + hook of EN19; needs about 8 s to read) |
+| 50 | 26 | 追蹤我們 | — | E17 |
 
 Total 89 s to the start of the follow page (EN01, EN44 count the same way). Max reading speed 2.5 w/s (E10, E11).
 

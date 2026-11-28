@@ -60,5 +60,35 @@
   "id": "DAHWtDlujT0",
   "title": "C-01 天論三家"
  },
- "_commit_fix": "942f35ec810cf826183bd1e5fc6a95dfc2831a93（天球_地層、天球_極軸層 左緣標籤內移後重傳）"
+ "_commit_fix": "942f35ec810cf826183bd1e5fc6a95dfc2831a93（天球_地層、天球_極軸層 左緣標籤內移後重傳）",
+ "en": {
+  "design_id": "DAHZrd7a_uo",
+  "design_title": "EN42 C-01 天論三家",
+  "commit": "f13283f9675ec55650ab638c9c887d4054eba5ed",
+  "concept": {
+   "_三家並置/論天三家_題辭層_透明.png": "MAHcOuvqH3Y",
+   "_三家並置/論天三家_蓋天層_透明.png": "MAHcOi2XtCY",
+   "_三家並置/論天三家_渾天層_透明.png": "MAHcOrdbHac",
+   "_三家並置/論天三家_宣夜層_透明.png": "MAHcOtHdYKM",
+   "蓋天說/蓋天兩版_題辭層_透明.png": "MAHcOslB848",
+   "蓋天說/蓋天兩版_第一版層_透明.png": "MAHcOo0CB6Y",
+   "蓋天說/蟻行磨石_磨盤層_透明.png": "MAHcOiStnsU",
+   "蓋天說/蟻行磨石_題辭層_透明.png": "MAHcOrVY9Wg",
+   "蓋天說/蟻行磨石_蟻層_透明.png": "MAHcOrM7zTs",
+   "蓋天說/蟻行磨石_旋向層_透明.png": "MAHcOham2Cc",
+   "渾天說/天球_題辭層_透明.png": "MAHcOn-WTkQ",
+   "渾天說/天球_天球層_透明.png": "MAHcOmL-ab0",
+   "渾天說/天球_地層_透明.png": "MAHcOg70r34",
+   "渾天說/天球_載水而浮層_透明.png": "MAHcOrECw58",
+   "_三家並置/論天三家_評_出處層_透明.png": "MAHcOm1rNDI",
+   "_三家並置/論天三家_評_蓋天層_透明.png": "MAHcOpDFGL0",
+   "_三家並置/論天三家_評_渾天層_透明.png": "MAHcOstweNU",
+   "_三家並置/論天三家_評_宣夜層_透明.png": "MAHcOpcOGcE",
+   "_三家並置/論天三家_宣夜高亮層_透明.png": "MAHcOvRxRD4",
+   "宣夜說/宣夜_題辭層_透明.png": "MAHcOj5DJNA",
+   "宣夜說/宣夜_日月五星層_透明.png": "MAHcOkX6YTY",
+   "宣夜說/宣夜_題辭2層_透明.png": "MAHcOrYEsmE"
+  },
+  "note": "宣夜_氣_第1–3層、眾星層：英文版圖相同，沿用中文媒體 ID"
+ }
 }
