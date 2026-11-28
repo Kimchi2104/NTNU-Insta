@@ -6,7 +6,7 @@
 | Publish | **2027-03-17 (Wed) 21:00 Taiwan time** — EN19 in `06_發布月曆/節目表_萬國星空_英文版.csv` (five days after the Chinese episode on 3/12) |
 | Length | **85 s**, 15 beats, ~185 words on screen (no voice-over; text over light music) |
 | Story | One story only: **a friar wrote down 28 star names in 1614, then stopped** — and almost 400 years later, an astronomer working with the Guarani recovered several of them, among them a giant rhea reaching for two eggs. |
-| Canva | Copy of the Chinese design `A-25 圖皮瓜拉尼` → `EN19 A-25 圖皮瓜拉尼` (card 07). `Canva page` = Chinese 製作表 page + 1 (page 1 = cover). The Chinese design ends at page 52 (鏡頭18結束 carries the next-episode card); if it has extra end pages, put E14–E15 there instead. **Diagram pages** (4, 5, 7, 9, 11, 12, 14, 15, 17, 18): swap in the English PNGs from `05_素材/A-25_圖皮瓜拉尼/_概念圖/en/` (same file names); the black panel covers Y 415–1505, so the text goes in the strip **under the panel** (`bottom` = X 110, Y 1510, W 860, 40 px, ≤ 3 lines, as EN44) — nothing on the diagram itself. Sky pages: `bottom` = template EN-B lower third. Sky labels: translate the Chinese half (see Page sequence notes). |
+| Canva | **Done (2026-11-28, card 07)**: design `DAHZrWl9nSs` (55 pages; copy < 100 so no lean version). Copy of the Chinese design `A-25 圖皮瓜拉尼` → `EN19 A-25 圖皮瓜拉尼` (card 07). `Canva page` = Chinese 製作表 page + 1 (page 1 = cover). The Chinese design ends at page 52 (鏡頭18結束 carries the next-episode card); if it has extra end pages, put E14–E15 there instead. **Diagram pages** (4, 5, 7, 9, 11, 12, 14, 15, 17, 18): swap in the English PNGs from `05_素材/A-25_圖皮瓜拉尼/_概念圖/en/` (same file names); the black panel covers Y 415–1505, so the text goes in the strip **under the panel** (`bottom` = X 110, Y 1510, W 860, 40 px, ≤ 3 lines, as EN44) — nothing on the diagram itself. Sky pages: `bottom` = template EN-B lower third. Sky labels: translate the Chinese half (see Page sequence notes). |
 | Opening line | *One sky. The Tupinambá saw — an ostrich hungry for eggs.* |
 | Reading speed | ≤ 2.5 words/sec on every beat (max 2.4; = words in Text ÷ seconds that text is on screen, headline not counted) |
 
@@ -38,29 +38,29 @@
 
 | Canva page | Now | Chinese page name | Sec to next | Note |
 |---|---|---|---|---|
-| 1 | | 開場字卡 | 4.5 | Cover: text block replaced with English; EN · EP19 tag |
-| 2 | | 鏡頭01開始 | 2 | E02; labels → Yandoutin (rhea) / Ouyra-Oupia (two eggs) |
-| 3 | | 鏡頭01結束＝鏡頭02開始 | 2 | E02 |
-| 4 | | 鏡頭02-概念圖1 | 3 | E02; English `C-A25-01_馬拉尼昂島_地圖層` |
-| 5 | | 鏡頭02-概念圖2 | 3 | E02; ＋English `航線層` |
-| 6 | | 鏡頭02-概念圖收＝鏡頭03開始 | 1.5 | E03; diagram fades |
-| 7 | | 鏡頭03-概念圖 | 3.5 | E03; English `C-A25-02_1614年的書_扉頁層` (title page, caption “Claude d’Abbeville (Capuchin friar)”) |
-| 8 | | 鏡頭03-概念圖收＝鏡頭04開始 | 1.5 | E04 |
-| 9 | | 鏡頭04-概念圖 | 4.5 | E04; English `C-A25-02_1614年的書_原文層` (“A name for every star”, nom propre boxed) |
-| 10 | | 鏡頭04-概念圖收＝鏡頭05開始 | 1.5 | E05 |
-| 11 | | 鏡頭05-概念圖1 | 2.5 | E05; English `C-A25-03_二十八個名字_名單層` |
-| 12 | | 鏡頭05-概念圖2 | 3.5 | E05; ＋English `九個層` (nine names with English meanings) |
-| 13 | | 鏡頭05-概念圖收＝鏡頭06開始 | 1.5 | E06 |
-| 14 | | 鏡頭06-概念圖1 | 3 | E06; English `C-A25-03_二十八個名字_結尾原文層` (“Many others I leave out”) |
-| 15 | | 鏡頭06-概念圖2 | 3 | E06; ＋English `問號層` (28 tiles; Pleiades, morning star, a cross) |
-| 16 | | 鏡頭06-概念圖收＝鏡頭07開始 | 4.5 | E07; diagram fades; half a second of empty sky before the text, as in Chinese |
-| 17 | | 鏡頭07-概念圖1 | 5.5 | E08; English `C-A25-04_兩千五百公里_地圖層` |
-| 18 | | 鏡頭07-概念圖2 | 5 | E09; ＋English `時間軸層` |
-| 19 | | 鏡頭07-概念圖收＝鏡頭08開始＝鏡頭09開始 | 7 | E10; whole rhea lit; labels → Yandoutin / white ostrich (rhea), small “identified by Afonso” |
-| 20 | | 鏡頭09結束＝鏡頭10開始 | 4.5 | E11; close-up on the beak; label → Ouyra-Oupia / two eggs (the orange “swallowed eggs” circles stay but get no caption) |
-| 21 | | 鏡頭10結束 | 7 | E12; label 南十字抓頭 → the Southern Cross holds its head; then Match & Move straight to 51 (both south disc) |
-| 51 | | 鏡頭18開始 | 6 | E13; disc back upright, closing on Scorpius; label 鴕鳥的身體 → the rhea’s body; Chinese next-episode card removed from this page |
-| 52 | | 鏡頭18結束 | 5 | E14 + E15; end card text → Next Wednesday; keep the follow CTA |
+| 1 | 1 | 開場字卡 | 4.5 | Cover: text block replaced with English; EN · EP19 tag |
+| 2 | 2 | 鏡頭01開始 | 2 | E02; labels → Yandoutin (rhea) / Ouyra-Oupia (two eggs) |
+| 3 | 3 | 鏡頭01結束＝鏡頭02開始 | 2 | E02 |
+| 4 | 4 | 鏡頭02-概念圖1 | 3 | E02; English `C-A25-01_馬拉尼昂島_地圖層` |
+| 5 | 5 | 鏡頭02-概念圖2 | 3 | E02; ＋English `航線層` |
+| 6 | 6 | 鏡頭02-概念圖收＝鏡頭03開始 | 1.5 | E03; diagram fades |
+| 7 | 7 | 鏡頭03-概念圖 | 3.5 | E03; English `C-A25-02_1614年的書_扉頁層` (title page, caption “Claude d’Abbeville (Capuchin friar)”) |
+| 8 | 8 | 鏡頭03-概念圖收＝鏡頭04開始 | 1.5 | E04 |
+| 9 | 9 | 鏡頭04-概念圖 | 4.5 | E04; English `C-A25-02_1614年的書_原文層` (“A name for every star”, nom propre boxed) |
+| 10 | 10 | 鏡頭04-概念圖收＝鏡頭05開始 | 1.5 | E05 |
+| 11 | 11 | 鏡頭05-概念圖1 | 2.5 | E05; English `C-A25-03_二十八個名字_名單層` |
+| 12 | 12 | 鏡頭05-概念圖2 | 3.5 | E05; ＋English `九個層` (nine names with English meanings) |
+| 13 | 13 | 鏡頭05-概念圖收＝鏡頭06開始 | 1.5 | E06 |
+| 14 | 14 | 鏡頭06-概念圖1 | 3 | E06; English `C-A25-03_二十八個名字_結尾原文層` (“Many others I leave out”) |
+| 15 | 15 | 鏡頭06-概念圖2 | 3 | E06; ＋English `問號層` (28 tiles; Pleiades, morning star, a cross) |
+| 16 | 16 | 鏡頭06-概念圖收＝鏡頭07開始 | 4.5 | E07; diagram fades; half a second of empty sky before the text, as in Chinese |
+| 17 | 17 | 鏡頭07-概念圖1 | 5.5 | E08; English `C-A25-04_兩千五百公里_地圖層` |
+| 18 | 18 | 鏡頭07-概念圖2 | 5 | E09; ＋English `時間軸層` |
+| 19 | 19 | 鏡頭07-概念圖收＝鏡頭08開始＝鏡頭09開始 | 7 | E10; whole rhea lit; labels → Yandoutin / white ostrich (rhea), small “identified by Afonso” |
+| 20 | 20 | 鏡頭09結束＝鏡頭10開始 | 4.5 | E11; close-up on the beak; label → Ouyra-Oupia / two eggs (the orange “swallowed eggs” circles stay but get no caption) |
+| 21 | 21 | 鏡頭10結束 | 7 | E12; label 南十字抓頭 → the Southern Cross holds its head; then Match & Move straight to 51 (both south disc) |
+| 51 | 22 | 鏡頭18開始 | 6 | E13; disc back upright, closing on Scorpius; label 鴕鳥的身體 → the rhea’s body; Chinese next-episode card removed from this page |
+| 52 | 23 | 鏡頭18結束 | 5 | E14 + E15; end card text → Next Wednesday; keep the follow CTA |
 
 Total 85 s (last page included).
 
@@ -139,4 +139,4 @@ Not adopted:
 - E01 option A (“28 star names in 1614. Then: “I’ll skip the rest.””): every episode’s cover keeps the series pattern *One sky. The [people] saw — [X].* (Chinese 統一開頭 「同一片星空，圖皮南巴人看見——一隻想吃蛋的鴕鳥」); Gemini’s §3 note 2 allows this. The em-dash is the Chinese 「——」.
 - Gemini’s §3 note 3 (US spelling / Oxford comma): the series stays in international spelling (“recognised”, no Oxford comma), as EN01–EN14.
 
-Canva: no English blocks yet in `A-25_Canva媒體ID.json`, nothing to replace.
+Canva: English block recorded in `A-25_Canva媒體ID.json` (`en`).
