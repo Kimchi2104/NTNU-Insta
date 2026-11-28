@@ -459,5 +459,15 @@
   "追蹤我們": "PBQssKFW4z60wZ0y",
   "參考文獻": "PBZjlzXD8ZzpjsVk"
  },
- "swap_fix": "第72、98頁（Canva 第73、99頁）已由使用者手工換成前一頁的圖層"
+ "swap_fix": "第72、98頁（Canva 第73、99頁）已由使用者手工換成前一頁的圖層",
+ "en": {
+  "design_id": "DAHcOVbtS0A",
+  "design_title": "EN16 A-22 白俄羅斯（精簡）",
+  "source_design_id": "DAHZrYC_6Ks",
+  "commit": "d233b0c4eaebfb3942183c0a63d26371d23dca51",
+  "concept": {
+   "C-A22-03_雷聲車輪_車輪層_透明.png": "MAHcOVpZGVA",
+   "C-A22-03_雷聲車輪_閃電層_透明.png": "MAHcOYqaWgs"
+  }
+ }
 }
