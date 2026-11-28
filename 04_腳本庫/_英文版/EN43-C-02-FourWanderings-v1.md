@@ -6,7 +6,7 @@
 | Publish | **2027-03-28 (Sun) 21:00 Taiwan time**: EN43 in `06_發布月曆/節目表_萬國星空_英文版.csv` (an already-aired Chinese episode; Sunday slot) |
 | Length | **78 s** (including the 3 s follow page), 13 beats, ~165 words incl. the cover (no voice-over; text over light music) |
 | Story | One story only: **the boat with closed windows**. A Han-dynasty text says the earth drifts back and forth every year and never stops — we just can't feel it, like a person sitting in a boat's cabin with the windows shut. About 1,600 years later Galileo used a ship's cabin too. Then the line the Chinese marks 「不可剪」: the two “moving earths” are different, only the insight is shared. Per the schedule, “earlier than Galileo” is **not** the hook |
-| Canva | Copy of `C-02 地有四遊` → `EN43 C-02 地有四遊` (card 07). **C-02 page numbers = the numbers in `05_素材/C-02_地有四游/_canva/C-02_逐頁製作表.md` as written** (that table already counts the opening page as p1, so no +1, as with C-03/EN44); 下集見 = 36, 追蹤 = 37, 參考文獻 = 38. Every content page is a concept diagram (1080 × 1080 square at Y 420–1500): swap in the English layers from `05_素材/C-02_地有四游/en/` (same sub-folders and file names as the Chinese layers; moved layers keep the Chinese offsets). Text goes **only in the strip under the square** (`bottom` = X 110, Y 1505, W 860, 40 px, ≤ 3 lines) — nothing over the diagram; no headlines on content pages, because each English diagram carries its own title. |
+| Canva | `EN43 C-02 地有四遊` (DAHZrQFYHko), a copy of the Chinese design. **Placed 2026-11-28**: English layers + strip text on 22 content pages, cover, next-episode and follow pages; they now sit in order as Canva pages 1–24 (the "Now" column below), pages 25–38 = unused — delete them in grid view. Page numbers elsewhere in this file and in the speaker notes are the original numbers. Strip text = 40 px, X 110 Y 1505 W 860. Copy of `C-02 地有四遊` → `EN43 C-02 地有四遊` (card 07). **C-02 page numbers = the numbers in `05_素材/C-02_地有四游/_canva/C-02_逐頁製作表.md` as written** (that table already counts the opening page as p1, so no +1, as with C-03/EN44); 下集見 = 36, 追蹤 = 37, 參考文獻 = 38. Every content page is a concept diagram (1080 × 1080 square at Y 420–1500): swap in the English layers from `05_素材/C-02_地有四游/en/` (same sub-folders and file names as the Chinese layers; moved layers keep the Chinese offsets). Text goes **only in the strip under the square** (`bottom` = X 110, Y 1505, W 860, 40 px, ≤ 3 lines) — nothing over the diagram; no headlines on content pages, because each English diagram carries its own title. |
 | Opening line | *One sky. Han China said: the earth always moves — unnoticed.* (= the Chinese 統一開頭 「同一片星空，漢朝人說——大地一直在動，只是你不知道。」) |
 | Reading speed | ≤ 2.5 words/sec on every beat (max 2.5 on the cover, 2.3 elsewhere; = words in Text ÷ seconds that text is on screen, headline not counted) |
 
@@ -36,30 +36,30 @@
 
 | Canva page | Now | Chinese page name | Sec to next | Note |
 |---|---|---|---|---|
-| 1 | | 開頭頁 | 4 | Cover: text block replaced with English; EN · EP43 tag |
-| 3 | | 鏡頭02-地有四游 | 4 | E02; English `地有四游/地有四游_題辭層`＋`框層` (page 2, the C-01 recap, removed) |
-| 4 | | 鏡頭03-＋地塊 | 1.5 | E02; ＋`站位層`＋`地塊俯視層`＋`地塊側視層` |
-| 5 | | 鏡頭03-冬至 | 3 | E03; blocks moved as in the Chinese (−135, −135)／(0, −108); ＋`冬至層` |
-| 6 | | 鏡頭04-夏至 | 3.5 | E03; blocks (+135, +135)／(0, +108); ＋`夏至層` |
-| 7 | | 鏡頭05-春秋分 | 2.5 | E04; blocks back to centre; ＋`春秋分層` |
-| 8 | | 鏡頭05-＋軌跡→冬至 | 1 | E04; ＋`軌跡層` |
-| 9 | | 鏡頭05-→夏至 | 1 | E04 |
-| 10 | | 鏡頭05-→回中 | 1.5 | E04 |
-| 15 | | 鏡頭08-地恆動不止 | 4.5 | E05; English `舟行不覺/舟行不覺_恆動層` (pages 11–14, the shadow reasoning, removed) |
-| 16 | | 鏡頭09-大舟 | 1.5 | E06; English `舟行不覺_題辭層`＋`水層` |
-| 17 | | 鏡頭09-＋船 | 2 | E06; ＋`船層` (−60, 0) |
-| 18 | | 鏡頭09-＋閉牖 | 2 | E06; ＋`閉牖層` (“windows shut”) |
-| 19 | | 鏡頭09-＋人 | 2.5 | E06; ＋`人層` |
-| 20 | | 鏡頭09-舟行 | 3.5 | E07; boat layers to (+60, 0); ＋`行進層` |
-| 21 | | 鏡頭10-兩種視角 | 2.5 | E08; English `兩種視角/兩種視角_分隔層`＋`艙外層` |
-| 22 | | 鏡頭10-＋艙內 | 2 | E08; ＋`艙內層` |
-| 23 | | 鏡頭10-＋結論 | 3.5 | E08; ＋`結論層` |
-| 24 | | 鏡頭11-時間軸 | 4.5 | E09; English `時間軸/時間軸_題辭層`＋`軸層` |
-| 25 | | 鏡頭11-＋間隔 | 5 | E09; ＋`間隔層` (“about 1,600 years apart”) |
-| 26 | | 鏡頭12-＋差異 | 7 | E10; ＋`差異層` |
-| 27 | | 鏡頭13-＋相同 | 9 | E11; ＋`相同層` (pages 28–35, Yao Xin and the summary card, removed) |
-| 36 | | 下集見 | 3.5 | E12 |
-| 37 | | 追蹤我們 | 3 | E13 |
+| 1 | 1 | 開頭頁 | 4 | Cover: text block replaced with English; EN · EP43 tag |
+| 3 | 2 | 鏡頭02-地有四游 | 4 | E02; English `地有四游/地有四游_題辭層`＋`框層` (page 2, the C-01 recap, removed) |
+| 4 | 3 | 鏡頭03-＋地塊 | 1.5 | E02; ＋`站位層`＋`地塊俯視層`＋`地塊側視層` |
+| 5 | 4 | 鏡頭03-冬至 | 3 | E03; blocks moved as in the Chinese (−135, −135)／(0, −108); ＋`冬至層` |
+| 6 | 5 | 鏡頭04-夏至 | 3.5 | E03; blocks (+135, +135)／(0, +108); ＋`夏至層` |
+| 7 | 6 | 鏡頭05-春秋分 | 2.5 | E04; blocks back to centre; ＋`春秋分層` |
+| 8 | 7 | 鏡頭05-＋軌跡→冬至 | 1 | E04; ＋`軌跡層` |
+| 9 | 8 | 鏡頭05-→夏至 | 1 | E04 |
+| 10 | 9 | 鏡頭05-→回中 | 1.5 | E04 |
+| 15 | 10 | 鏡頭08-地恆動不止 | 4.5 | E05; English `舟行不覺/舟行不覺_恆動層` (pages 11–14, the shadow reasoning, removed) |
+| 16 | 11 | 鏡頭09-大舟 | 1.5 | E06; English `舟行不覺_題辭層`＋`水層` |
+| 17 | 12 | 鏡頭09-＋船 | 2 | E06; ＋`船層` (−60, 0) |
+| 18 | 13 | 鏡頭09-＋閉牖 | 2 | E06; ＋`閉牖層` (“windows shut”) |
+| 19 | 14 | 鏡頭09-＋人 | 2.5 | E06; ＋`人層` |
+| 20 | 15 | 鏡頭09-舟行 | 3.5 | E07; boat layers to (+60, 0); ＋`行進層` |
+| 21 | 16 | 鏡頭10-兩種視角 | 2.5 | E08; English `兩種視角/兩種視角_分隔層`＋`艙外層` |
+| 22 | 17 | 鏡頭10-＋艙內 | 2 | E08; ＋`艙內層` |
+| 23 | 18 | 鏡頭10-＋結論 | 3.5 | E08; ＋`結論層` |
+| 24 | 19 | 鏡頭11-時間軸 | 4.5 | E09; English `時間軸/時間軸_題辭層`＋`軸層` |
+| 25 | 20 | 鏡頭11-＋間隔 | 5 | E09; ＋`間隔層` (“about 1,600 years apart”) |
+| 26 | 21 | 鏡頭12-＋差異 | 7 | E10; ＋`差異層` |
+| 27 | 22 | 鏡頭13-＋相同 | 9 | E11; ＋`相同層` (pages 28–35, Yao Xin and the summary card, removed) |
+| 36 | 23 | 下集見 | 3.5 | E12 |
+| 37 | 24 | 追蹤我們 | 3 | E13 |
 
 Total 78 s (including the 3 s follow page).
 
