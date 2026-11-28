@@ -60,5 +60,18 @@
   },
   "備註": "原設計刪第33–136頁、封面與下集見改完後，用 merge-designs 把A第4–39頁、B全部插回封面之後；merge-designs 對超過99頁的設計可刪頁、可插頁；一次只收一個操作",
   "頁序修正": "2026-11-28：併回時兩段各自倒序（第2–37頁是鏡頭08→01、第38–105頁是鏡頭20→09）。已用 merge-designs move_pages 原地轉回，讀備註核對過；英文副本 DAHZrbts-0I（EN17 A-23 羅馬尼亞，108頁）同樣修正。沒有刪頁。"
+ },
+ "en": {
+  "design_id": "DAHcOzUHxQo",
+  "design_title": "EN17 A-23 羅馬尼亞（精簡）",
+  "source_design_id": "DAHZrbts-0I",
+  "commit": "9b4c3b2768c2d0878c3584a2ac7190383a8a5181",
+  "pages": 33,
+  "concept": {
+   "C-A23-01_星圖層_en": "MAHcOyOFHZA",
+   "C-A23-01_回信層_en": "MAHcO7CTqsg",
+   "C-A23-01_一年層_en": "MAHcOyTijic"
+  },
+  "備註": "精簡稿：33頁＝Page sequence 表列序，無待刪頁；原副本 DAHZrbts-0I（108頁）可刪"
  }
 }
