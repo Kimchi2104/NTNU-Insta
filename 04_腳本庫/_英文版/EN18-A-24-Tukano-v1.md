@@ -30,7 +30,7 @@
 | E12 | 7 | 57, 58, 59 | top | A whole year of floods | *(English diagram `en/C-A24-05` ring, all layers; its centre line reads "The sky reads almost like a river"; headline only)* | — |
 | E13 | 8 | 74, 75, 76, 77 | top | Northern skies this week | After dark, look low in the northwest: the west half of Cassiopeia’s W is the jaguar’s head. | 2.1 |
 | E14 | 6 | 78, 80 | top | | On the Tiquié, it’s touching the horizon — by their calendar, the jaguar’s flood. | 2.2 |
-| E15 | 3 | 98 | endcard | Next Wednesday | Tupi-Guarani: a sky published in 1614. | 2.0 |
+| E15 | 3 | 98 | endcard | Next Sunday | Ancient China's Three Theories of the Sky. An umbrella, an egg, or no shell at all? | 2.3 |
 | E16 | 3 | 99 | endcard | | Follow for a new sky every week. | 2.3 |
 
 ## Page sequence (what the editor sets in Canva)
@@ -39,41 +39,41 @@
 
 | Canva page | Now | Chinese page name | Sec to next | Note |
 |---|---|---|---|---|
-| 1 | | 開場字卡 | 3 | Cover: text block replaced with English; EN · EP18 tag |
-| 2 | | 鏡頭01開始 | 3 | E02; then straight to 7 (pages 3–6, the same push-in, removed) |
-| 7 | | 鏡頭01結束＝鏡頭02開始 | 3 | E02; then straight to 14 (pages 8–13, the Tiquié map and the hand-measuring diagrams, removed; 7 and 13 are the same frame) |
-| 14 | | 鏡頭04開始 | 2 | E03 |
-| 15 | | 鏡頭04-中1 | 2 | E03 |
-| 16 | | 鏡頭04-中2 | 2 | E03 |
-| 17 | | 鏡頭04-中3 | 2 | E04 |
-| 18 | | 鏡頭04結束＝鏡頭05開始 | 3 | E04 |
-| 19 | | 鏡頭05-概念圖1 | 2 | diagram → English (`_概念圖/en/C-A24-03_poero漲水_落下層_透明.png`); E05 headline |
-| 20 | | 鏡頭05-概念圖2 | 2 | + `en/C-A24-03_poero漲水_雨層_透明.png`; E05 headline |
-| 21 | | 鏡頭05-概念圖3 | 3 | + `en/C-A24-03_poero漲水_漲水層_透明.png`; E05 headline |
-| 22 | | 鏡頭05-概念圖收＝鏡頭06開始 | 5 | diagram fades; E06; then straight to 26 (pages 23–25, the equator vs Taipei star-trail diagram, removed; 22 and 25 are the same frame) |
-| 26 | | 鏡頭07開始 | 4 | E07; labels Mhʉã／小魚, Dahsiʉ／蝦 → Mhʉã／little fish, Dahsiʉ／shrimp |
-| 27 | | 鏡頭07-概念圖1 | 2 | diagram → English (`en/C-A24-05_漲水年曆環_二月層_透明.png`); E08 headline |
-| 28 | | 鏡頭07-概念圖2 | 3 | + `en/C-A24-05_漲水年曆環_三四月層_透明.png`; E08 headline; then straight to 30 (page 29, the diagram fade, removed) |
-| 30 | | 鏡頭08開始＝鏡頭09開始 | 7 | E09; label Ñohkoatero／一群星（昴宿） → Ñohkoatero／group of stars (Pleiades); then Match & Move straight to 45 (pages 31–44, the fish rack, the adze handle and the bitten leg, the egret, removed; the long chart slides to Scorpius) |
-| 45 | | 鏡頭12-中1 | 2 | E10; then straight to 47 |
-| 47 | | 鏡頭12-中3 | 2 | E10; then straight to 50 |
-| 50 | | 鏡頭12結束＝鏡頭13開始 | 3 | E10; labels Aña／毒蛇（天蠍＋人馬） → Aña／venomous snake (Sco + Sgr); 毒囊（心宿二） → venom sac (Antares); 頭／蛋／尾巴 (if placed) → eggs／tail only; drop 頭 (the beheading is not in the English) |
-| 51 | | 鏡頭13-中1 | 2 | E11; then straight to 53 |
-| 53 | | 鏡頭13-中3 | 2 | E11; then straight to 56 |
-| 56 | | 鏡頭13結束＝鏡頭14開始 | 3 | E11; label Pamõ／犰狳（天鷹＋海豚） → Pamõ／armadillo (Aql + Del); the Chinese small line 「只畫公開描述的星」 → delete (the drawing itself stays public-stars-only; no flute shape) |
-| 57 | | 鏡頭14-概念圖1 | 2 | diagram → English (`en/C-A24-05_漲水年曆環_二月層_透明.png`); E12 headline |
-| 58 | | 鏡頭14-概念圖2 | 2 | + `en/C-A24-05_漲水年曆環_三四月層_透明.png`; E12 headline |
-| 59 | | 鏡頭14-概念圖3 | 3 | + `en/C-A24-05_漲水年曆環_全年層_透明.png`; E12 headline; then **hard cut** to 74 (pages 60–73, siõka and Jupiter 2006, meteors and Cardoso's name, the long-chart-to-disk transition, removed) |
-| 74 | | 鏡頭17開始 | 2 | E13 |
-| 75 | | 鏡頭17-中1 | 2 | E13 |
-| 76 | | 鏡頭17-中2 | 2 | E13 |
-| 77 | | 鏡頭17-中3 | 2 | E13; label Yai／美洲豹 → Yai／jaguar (head / forelegs / tail labels, if placed → head／forelegs／tail) |
-| 78 | | 鏡頭17-中4 | 2 | E14; then straight to 80 |
-| 80 | | 鏡頭17結束 | 4 | E14; then Match & Move straight to 98 (pages 81–97, the Taipei viewing card, the Pleiades–Hyades–Orion line with Jupiter and Mars, the Tupi teaser shot, removed) |
-| 98 | | 下集見 | 3 | E15; thumbnail = EN19 cover (page number assumed, see header) |
-| 99 | | 追蹤我們 | 3 | E16 (page number assumed) |
+| 1 | 1 | 開場字卡 | 3 | Cover: text block replaced with English; EN · EP18 tag |
+| 2 | 2 | 鏡頭01開始 | 3 | E02; then straight to 7 (pages 3–6, the same push-in, removed) |
+| 7 | 3 | 鏡頭01結束＝鏡頭02開始 | 3 | E02; then straight to 14 (pages 8–13, the Tiquié map and the hand-measuring diagrams, removed; 7 and 13 are the same frame) |
+| 14 | 4 | 鏡頭04開始 | 2 | E03 |
+| 15 | 5 | 鏡頭04-中1 | 2 | E03 |
+| 16 | 6 | 鏡頭04-中2 | 2 | E03 |
+| 17 | 7 | 鏡頭04-中3 | 2 | E04 |
+| 18 | 8 | 鏡頭04結束＝鏡頭05開始 | 3 | E04 |
+| 19 | 9 | 鏡頭05-概念圖1 | 2 | diagram → English (`_概念圖/en/C-A24-03_poero漲水_落下層_透明.png`); E05 headline |
+| 20 | 10 | 鏡頭05-概念圖2 | 2 | + `en/C-A24-03_poero漲水_雨層_透明.png`; E05 headline |
+| 21 | 11 | 鏡頭05-概念圖3 | 3 | + `en/C-A24-03_poero漲水_漲水層_透明.png`; E05 headline |
+| 22 | 12 | 鏡頭05-概念圖收＝鏡頭06開始 | 5 | diagram fades; E06; then straight to 26 (pages 23–25, the equator vs Taipei star-trail diagram, removed; 22 and 25 are the same frame) |
+| 26 | 13 | 鏡頭07開始 | 4 | E07; labels Mhʉã／小魚, Dahsiʉ／蝦 → Mhʉã／little fish, Dahsiʉ／shrimp |
+| 27 | 14 | 鏡頭07-概念圖1 | 2 | diagram → English (`en/C-A24-05_漲水年曆環_二月層_透明.png`); E08 headline |
+| 28 | 15 | 鏡頭07-概念圖2 | 3 | + `en/C-A24-05_漲水年曆環_三四月層_透明.png`; E08 headline; then straight to 30 (page 29, the diagram fade, removed) |
+| 30 | 16 | 鏡頭08開始＝鏡頭09開始 | 7 | E09; label Ñohkoatero／一群星（昴宿） → Ñohkoatero／group of stars (Pleiades); then Match & Move straight to 45 (pages 31–44, the fish rack, the adze handle and the bitten leg, the egret, removed; the long chart slides to Scorpius) |
+| 45 | 17 | 鏡頭12-中1 | 2 | E10; then straight to 47 |
+| 47 | 18 | 鏡頭12-中3 | 2 | E10; then straight to 50 |
+| 50 | 19 | 鏡頭12結束＝鏡頭13開始 | 3 | E10; labels Aña／毒蛇（天蠍＋人馬） → Aña／venomous snake (Sco + Sgr); 毒囊（心宿二） → venom sac (Antares); 頭／蛋／尾巴 (if placed) → eggs／tail only; drop 頭 (the beheading is not in the English) |
+| 51 | 20 | 鏡頭13-中1 | 2 | E11; then straight to 53 |
+| 53 | 21 | 鏡頭13-中3 | 2 | E11; then straight to 56 |
+| 56 | 22 | 鏡頭13結束＝鏡頭14開始 | 3 | E11; label Pamõ／犰狳（天鷹＋海豚） → Pamõ／armadillo (Aql + Del); the Chinese small line 「只畫公開描述的星」 → delete (the drawing itself stays public-stars-only; no flute shape) |
+| 57 | 23 | 鏡頭14-概念圖1 | 2 | diagram → English (`en/C-A24-05_漲水年曆環_二月層_透明.png`); E12 headline |
+| 58 | 24 | 鏡頭14-概念圖2 | 2 | + `en/C-A24-05_漲水年曆環_三四月層_透明.png`; E12 headline |
+| 59 | 25 | 鏡頭14-概念圖3 | 3 | + `en/C-A24-05_漲水年曆環_全年層_透明.png`; E12 headline; then **hard cut** to 74 (pages 60–73, siõka and Jupiter 2006, meteors and Cardoso's name, the long-chart-to-disk transition, removed) |
+| 74 | 26 | 鏡頭17開始 | 2 | E13 |
+| 75 | 27 | 鏡頭17-中1 | 2 | E13 |
+| 76 | 28 | 鏡頭17-中2 | 2 | E13 |
+| 77 | 29 | 鏡頭17-中3 | 2 | E13; label Yai／美洲豹 → Yai／jaguar (head / forelegs / tail labels, if placed → head／forelegs／tail) |
+| 78 | 30 | 鏡頭17-中4 | 2 | E14; then straight to 80 |
+| 80 | 31 | 鏡頭17結束 | 4 | E14; then Match & Move straight to 98 (pages 81–97, the Taipei viewing card, the Pleiades–Hyades–Orion line with Jupiter and Mars, the Tupi teaser shot, removed) |
+| 98 | 32 | 下集見 | 7 | E15 (card 7 s so 16 words stay ≤ 2.5 w/s); next episode by publish date = EN42, not EN19; thumbnail still the old image |
+| 99 | 33 | 追蹤我們 | 3 | E16 (page number assumed) |
 
-Total 89 s.
+Total 93 s (end card 7 s, was 3 s).
 
 ## Glossary (every name used)
 
