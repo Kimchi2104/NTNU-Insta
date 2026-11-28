@@ -45,5 +45,19 @@
     "C-A24-06_流星與名字_流星層_透明.png": "MAHazB51yG8",
     "C-A24-08_這週末抬頭看_圖卡.png": "MAHazKlr4hU"
   },
-  "design_note": "DAHWtHll2X0 曾達 128 頁無法開交易，已複製為 100 頁的 DAHazKTMdH8 繼續製作"
+  "design_note": "DAHWtHll2X0 曾達 128 頁無法開交易，已複製為 100 頁的 DAHazKTMdH8 繼續製作",
+  "en": {
+    "design_id": "DAHcOs3l_BI",
+    "design_title": "EN18 A-24 圖卡諾（精簡）",
+    "source_design_id": "DAHZrQJVvOo",
+    "commit": "f13283f9675ec55650ab638c9c887d4054eba5ed",
+    "concept": {
+      "C-A24-03_poero漲水_漲水層_透明.png": "MAHcOoou7YI",
+      "C-A24-03_poero漲水_落下層_透明.png": "MAHcOv9EksM",
+      "C-A24-03_poero漲水_雨層_透明.png": "MAHcOj5hh0o",
+      "C-A24-05_漲水年曆環_三四月層_透明.png": "MAHcOoKkULo",
+      "C-A24-05_漲水年曆環_二月層_透明.png": "MAHcOsIDxtM",
+      "C-A24-05_漲水年曆環_全年層_透明.png": "MAHcOsSa76k"
+    }
+  }
 }
