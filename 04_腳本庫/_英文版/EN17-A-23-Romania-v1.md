@@ -6,7 +6,7 @@
 | Publish | **2027-03-03 (Wed) 21:00 Taiwan time**: EN17 in `06_發布月曆/節目表_萬國星空_英文版.csv` |
 | Length | **90 s**, 16 beats, ~187 words on screen (no voice-over; text over light music) |
 | Story | One story only: **the winter sky is a shepherd's farm**. In 1896 Ion Otescu sent a star chart to village teachers to ask the oldest farmers what the stars were called; he found that outside the summer farm work, only shepherds kept watching. Their sky: Capella the she-goat and her three kids, Sirius on the sheepdog, the hen and chicks, the boars and their "Alarm Clock", the Shepherd himself (Vega) with his sheep, and a well for the flock. Ends with a sky-watching tip |
-| Canva | Not made yet. Copy of the finished Chinese design `A-23 羅馬尼亞` (card 07; built from two working copies, A `DAHazPO0iHU` + B `DAHazNhVEc8`, merged after the 100-page limit; see `05_素材/A-23_羅馬尼亞/_v4大畫布/_卡04進度/交接.md`), to be named `EN17 A-23 羅馬尼亞`. Page numbers below are the merged design's numbers (= Chinese 製作表 page + 1; page 1 = cover, 106 = 下集見, 107 = 追蹤我們). |
+| Canva | **Done (2026-11-28), final design = slim file `EN17 A-23 羅馬尼亞（精簡）` (`DAHcOzUHxQo`, 33 pages, page n = row n of the table below); the 108-page copy `DAHZrbts-0I` can be deleted.** Copy of the finished Chinese design `A-23 羅馬尼亞` (card 07; built from two working copies, A `DAHazPO0iHU` + B `DAHazNhVEc8`, merged after the 100-page limit; see `05_素材/A-23_羅馬尼亞/_v4大畫布/_卡04進度/交接.md`), to be named `EN17 A-23 羅馬尼亞`. Page numbers below are the merged design's numbers (= Chinese 製作表 page + 1; page 1 = cover, 106 = 下集見, 107 = 追蹤我們). |
 | Opening line | *One sky. Romanian shepherds saw — a farm in the stars.* |
 | Reading speed | ≤ 2.5 words/sec on every page (max 2.43: E07; = words in Text ÷ seconds on screen, headline not counted; cover excluded, as in EN01–EN16) |
 
@@ -39,39 +39,39 @@
 
 | Canva page | Now | Chinese page name | Sec to next | Note |
 |---|---|---|---|---|
-| 1 | | 開場字卡 | 3 | Cover: text block replaced with English; EN · EP17 tag |
-| 2 | | 鏡頭01開始 | 3 | E02; label Kastsy／割草的人（白俄） → delete (the Belarus bridge is not in the English); then straight to 7 (pages 3–6, the same zoom, removed) |
-| 7 | | 鏡頭01結束＝鏡頭02開始 | 3 | E02 |
-| 8 | | 鏡頭02-概念圖1 | 3 | diagram → English (`_概念圖/en/C-A23-01_Otescu的星圖與回信_星圖層_透明.png`); E03 headline |
-| 9 | | 鏡頭02-概念圖2 | 3 | + `en/C-A23-01_Otescu的星圖與回信_回信層_透明.png`; E03 headline |
-| 10 | | 鏡頭02-概念圖收＝鏡頭03開始 | 3 | diagram fades; E04 |
-| 11 | | 鏡頭03-概念圖 | 3 | diagram → English (`en/C-A23-01_Otescu的星圖與回信_一年層_透明.png`); E05 headline |
-| 12 | | 鏡頭03-概念圖收＝鏡頭04開始 | 5 | diagram fades; E06 |
-| 13 | | 鏡頭04-中1 | 2 | E07 |
-| 14 | | 鏡頭04-中2 | 2 | E07; then straight to 16 (page 15, same slide, removed) |
-| 16 | | 鏡頭04結束＝鏡頭05開始 | 3 | E07; labels Capra／母山羊, Iezii／小羊 → Capra／the she-goat, Iezii／her kids; cross-culture tags Capella／Haedi／Kaza → delete (the Latin and Belarusian goats are not in the English); then Match & Move straight to 22 (pages 17–21, the Latin Capella shot, removed) |
-| 22 | | 鏡頭06-中1 | 2 | E08 |
-| 23 | | 鏡頭06-中2 | 2 | E08 |
-| 24 | | 鏡頭06-中3 | 2 | E08 |
-| 25 | | 鏡頭06結束＝鏡頭07開始 | 3 | E08; labels Dulăul／看羊的大狗, Cățelul／小狗 → Dulăul／the sheepdog, Cățelul／the little dog; cross-culture tag 中國：天狼 → delete |
-| 26 | | 鏡頭07-中1 | 2 | E09 |
-| 27 | | 鏡頭07-中2 | 2 | E09 |
-| 28 | | 鏡頭07-中3 | 2 | E10 |
-| 29 | | 鏡頭07結束＝鏡頭08開始 | 5 | E10; labels Cloșca cu pui／母雞帶小雞, Vierii／公豬 → Cloșca cu pui／hen and chicks, Vierii／the boars; Luceafărul porcesc／豬的亮星, Deșteptătorul／鬧鐘 → the pigs’ bright star／the Alarm Clock; then Match & Move straight to 51 (pages 30–50, Orion's four tools, the Cart, Romulus and Remus, removed; the long chart slides from Taurus to Lyra) |
-| 51 | | 鏡頭11-中1 | 2 | E11 |
-| 52 | | 鏡頭11-中2 | 2 | E11 |
-| 53 | | 鏡頭11-中3 | 3 | E11 |
-| 54 | | 鏡頭11-中4 | 3 | E12; the clock corner tag (if placed) 00:34 升起・01:36 高過 10° → delete (Taipei times) |
-| 55 | | 鏡頭11結束＝鏡頭12開始 | 3 | E12; labels Ciobanul／牧羊人, 他的羊 → Ciobanul／the Shepherd, his sheep; then **hard cut** to 64 (pages 56–63, the princess with the yoke and the Cowherd–Weaver card, removed) |
-| 64 | | 鏡頭14開始 | 2 | E13 (hard cut in the Chinese too) |
-| 65 | | 鏡頭14-中1 | 2 | E13 |
-| 66 | | 鏡頭14-中2 | 2 | E13 |
-| 67 | | 鏡頭14-中3 | 3 | E13; labels Puțul／井, Jgheabul／水槽 → Puțul／the well, Jgheabul／the trough; then **hard cut** to 93 (pages 68–92, the setting well, the horse and the cowherd, Miorița and the star-name card, removed) |
-| 93 | | 鏡頭19開始 | 3 | E14 (hard cut in the Chinese too); label 天狼星 → Sirius |
-| 94 | | 鏡頭19-中1 | 2 | E14; + label Capra／母山羊 → Capra／the she-goat; then straight to 96 (page 95 removed) |
-| 96 | | 鏡頭19-中3 | 3 | E14; the Jupiter／Mars layer stays (it is the real sky) but no planet labels; then Match & Move straight to 106 (pages 97–105, the horse labels, the Taipei viewing card and the Chinese end-card shot, removed) |
-| 106 | | 下集見 | 4 | E15; thumbnail = EN18 cover |
-| 107 | | 追蹤我們 | 3 | E16 |
+| 1 | 1 | 開場字卡 | 3 | Cover: text block replaced with English; EN · EP17 tag |
+| 2 | 2 | 鏡頭01開始 | 3 | E02; label Kastsy／割草的人（白俄） → delete (the Belarus bridge is not in the English); then straight to 7 (pages 3–6, the same zoom, removed) |
+| 7 | 3 | 鏡頭01結束＝鏡頭02開始 | 3 | E02 |
+| 8 | 4 | 鏡頭02-概念圖1 | 3 | diagram → English (`_概念圖/en/C-A23-01_Otescu的星圖與回信_星圖層_透明.png`); E03 headline |
+| 9 | 5 | 鏡頭02-概念圖2 | 3 | + `en/C-A23-01_Otescu的星圖與回信_回信層_透明.png`; E03 headline |
+| 10 | 6 | 鏡頭02-概念圖收＝鏡頭03開始 | 3 | diagram fades; E04 |
+| 11 | 7 | 鏡頭03-概念圖 | 3 | diagram → English (`en/C-A23-01_Otescu的星圖與回信_一年層_透明.png`); E05 headline |
+| 12 | 8 | 鏡頭03-概念圖收＝鏡頭04開始 | 5 | diagram fades; E06 |
+| 13 | 9 | 鏡頭04-中1 | 2 | E07 |
+| 14 | 10 | 鏡頭04-中2 | 2 | E07; then straight to 16 (page 15, same slide, removed) |
+| 16 | 11 | 鏡頭04結束＝鏡頭05開始 | 3 | E07; labels Capra／母山羊, Iezii／小羊 → Capra／the she-goat, Iezii／her kids; cross-culture tags Capella／Haedi／Kaza → delete (the Latin and Belarusian goats are not in the English); then Match & Move straight to 22 (pages 17–21, the Latin Capella shot, removed) |
+| 22 | 12 | 鏡頭06-中1 | 2 | E08 |
+| 23 | 13 | 鏡頭06-中2 | 2 | E08 |
+| 24 | 14 | 鏡頭06-中3 | 2 | E08 |
+| 25 | 15 | 鏡頭06結束＝鏡頭07開始 | 3 | E08; labels Dulăul／看羊的大狗, Cățelul／小狗 → Dulăul／the sheepdog, Cățelul／the little dog; cross-culture tag 中國：天狼 → delete |
+| 26 | 16 | 鏡頭07-中1 | 2 | E09 |
+| 27 | 17 | 鏡頭07-中2 | 2 | E09 |
+| 28 | 18 | 鏡頭07-中3 | 2 | E10 |
+| 29 | 19 | 鏡頭07結束＝鏡頭08開始 | 5 | E10; labels Cloșca cu pui／母雞帶小雞, Vierii／公豬 → Cloșca cu pui／hen and chicks, Vierii／the boars; Luceafărul porcesc／豬的亮星, Deșteptătorul／鬧鐘 → the pigs’ bright star／the Alarm Clock; then Match & Move straight to 51 (pages 30–50, Orion's four tools, the Cart, Romulus and Remus, removed; the long chart slides from Taurus to Lyra) |
+| 51 | 20 | 鏡頭11-中1 | 2 | E11 |
+| 52 | 21 | 鏡頭11-中2 | 2 | E11 |
+| 53 | 22 | 鏡頭11-中3 | 3 | E11 |
+| 54 | 23 | 鏡頭11-中4 | 3 | E12; the clock corner tag (if placed) 00:34 升起・01:36 高過 10° → delete (Taipei times) |
+| 55 | 24 | 鏡頭11結束＝鏡頭12開始 | 3 | E12; labels Ciobanul／牧羊人, 他的羊 → Ciobanul／the Shepherd, his sheep; then **hard cut** to 64 (pages 56–63, the princess with the yoke and the Cowherd–Weaver card, removed) |
+| 64 | 25 | 鏡頭14開始 | 2 | E13 (hard cut in the Chinese too) |
+| 65 | 26 | 鏡頭14-中1 | 2 | E13 |
+| 66 | 27 | 鏡頭14-中2 | 2 | E13 |
+| 67 | 28 | 鏡頭14-中3 | 3 | E13; labels Puțul／井, Jgheabul／水槽 → Puțul／the well, Jgheabul／the trough; then **hard cut** to 93 (pages 68–92, the setting well, the horse and the cowherd, Miorița and the star-name card, removed) |
+| 93 | 29 | 鏡頭19開始 | 3 | E14 (hard cut in the Chinese too); label 天狼星 → Sirius |
+| 94 | 30 | 鏡頭19-中1 | 2 | E14; + label Capra／母山羊 → Capra／the she-goat; then straight to 96 (page 95 removed) |
+| 96 | 31 | 鏡頭19-中3 | 3 | E14; the Jupiter／Mars layer stays (it is the real sky) but no planet labels; then Match & Move straight to 106 (pages 97–105, the horse labels, the Taipei viewing card and the Chinese end-card shot, removed) |
+| 106 | 32 | 下集見 | 4 | E15; thumbnail = EN18 cover |
+| 107 | 33 | 追蹤我們 | 3 | E16 |
 
 Total 90 s.
 
