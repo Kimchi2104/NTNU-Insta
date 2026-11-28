@@ -52,5 +52,22 @@
   "狀態": "完成（待手工收尾）",
   "頁序": "1 封面｜2–52 內容頁 1–51｜53 下集見｜54 追蹤我們｜55 參考文獻｜56 製作團隊｜57 鳴謝｜58–83 舊參考文獻頁｜84–89 舊中間頁｜90–98 空白頁"
  },
- "design_pages_final": 98
+ "design_pages_final": 98,
+ "en": {
+  "design_id": "DAHZrWl9nSs",
+  "design_title": "EN19 A-25 圖皮",
+  "commit": "756b9a5b164b99646962152ff167dc06a309adec",
+  "concept": {
+   "C-A25-01_馬拉尼昂島_地圖層_透明.png": "MAHcPBcrVkE",
+   "C-A25-01_馬拉尼昂島_航線層_透明.png": "MAHcPJuDWHA",
+   "C-A25-02_1614年的書_扉頁層_透明.png": "MAHcPJKvwOw",
+   "C-A25-02_1614年的書_原文層_透明.png": "MAHcPBrKOoM",
+   "C-A25-03_二十八個名字_名單層_透明.png": "MAHcPO8QFyQ",
+   "C-A25-03_二十八個名字_九個層_透明.png": "MAHcPGwns4A",
+   "C-A25-03_二十八個名字_結尾原文層_透明.png": "MAHcPEbzkBg",
+   "C-A25-03_二十八個名字_問號層_透明.png": "MAHcPB_Lzns",
+   "C-A25-04_兩千五百公里_地圖層_透明.png": "MAHcPJ_Y0hc",
+   "C-A25-04_兩千五百公里_時間軸層_透明.png": "MAHcPOYwywM"
+  }
+ }
 }
