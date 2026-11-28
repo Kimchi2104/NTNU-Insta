@@ -78,8 +78,8 @@ TXT = {
         "c01_title": "How far South Sulawesi ships sailed", "c01_sub": "Hand-drawn sketch; routes are schematic",
         "sulawesi": "Sulawesi", "borneo": "Borneo", "java": "Java", "sumatra": "Sumatra", "malay": "Malay Peninsula",
         "png": "New\nGuinea", "aus": "Australia", "phil": "Philippines", "makassar": "Makassar", "bugis": "the Bugis",
-        "bugis2": "(South Sulawesi)", "r_arch": "all over the Indonesian archipelago", "r_west": "west: Malaya, Singapore",
-        "r_south": "south: northern Australia", "flores": "Flores Sea", "singapore": "Singapore",
+        "bugis2": "(South Sulawesi)", "r_arch": "all over the Indonesian archipelago", "r_west": "west: Malay Peninsula",
+        "r_south": "south: northern Australia", "flores": "Flores Sea", "singapore": "",
         "c01_foot": "Rasyid, Hidayat & Orchiston 2021, p. 550; boatbuilding: UNESCO 2017 (Pinisi)",
         "c02_title": "A star compass", "c02_sub": "Seen from Balobaloang: one bearing per port",
         "balo": "Balobaloang", "balo2": "(a small island in the Flores Sea)",
@@ -230,8 +230,9 @@ def c01_route(ax):
         curve(ax, a, M1(lat, lon), bend=bend, c=AMBER, lw=2.0, alpha=.75)
     curve(ax, a, M1(1.30, 103.9), bend=0.06, c=BLUE, lw=2.8)
     curve(ax, a, M1(-12.0, 133.5), bend=0.12, c=GREEN, lw=2.8)
-    x, y = M1.dot(ax, 1.29, 103.85, c=BLUE, s=60)
-    T(ax, x - 0.02, y + 0.045, tx("singapore"), 12, BLUE, ha="center", w="normal")
+    if tx("singapore"):                           # 英文版不標新加坡（EN20 審稿）：只留箭頭指向馬來半島
+        x, y = M1.dot(ax, 1.29, 103.85, c=BLUE, s=60)
+        T(ax, x - 0.02, y + 0.045, tx("singapore"), 12, BLUE, ha="center", w="normal")
     T(ax, *M1(-4.6, 108.6), tx("r_west"), 15, BLUE)
     T(ax, *M1(-13.3, 125.0), tx("r_south"), 15, GREEN)
     T(ax, *M1(2.6, 125.6), tx("r_arch"), 15, AMBER)
