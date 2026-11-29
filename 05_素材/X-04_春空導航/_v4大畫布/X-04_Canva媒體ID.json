@@ -49,5 +49,15 @@
   "C-X04-06_今晚抬頭看_圖卡.png": "MAHbBmPK01s"
  },
  "design_pages_final": 84,
- "progress": "內容頁 1–52 已排（設計頁序 2–53）；下集見、追蹤我們、參考文獻維持；舊範本頁 54–84 原樣在後"
+ "progress": "內容頁 1–52 已排（設計頁序 2–53）；下集見、追蹤我們、參考文獻維持；舊範本頁 54–84 原樣在後",
+ "en": {
+  "design_id": "DAHZrSlIYCY",
+  "design_title": "EN23 X-04 沿著斗柄找大角",
+  "commit": "fb48482e8fb731385edf6a4d70b40578348fd769",
+  "concept": {
+   "C-X04-01_弧線是真的_星點層_透明.png": "MAHcPVngkrM",
+   "C-X04-01_弧線是真的_圓層_透明.png": "MAHcPcQjnug",
+   "C-X04-01_弧線是真的_偏差層_透明.png": "MAHcPdOPx1o"
+  }
+ }
 }
