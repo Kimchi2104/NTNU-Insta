@@ -37,5 +37,15 @@
   "C-A28-09_兩條黃道_兩尺層_透明.png": "MAHbBl2nQYo",
   "C-A28-09_兩條黃道_十二宮層_透明.png": "MAHbBtmUNtE",
   "C-A28-10_今晚抬頭看_圖卡.png": "MAHbBshHVBk"
+ },
+ "en": {
+  "design_id": "DAHZrZ2X6kY",
+  "design_title": "EN24 A-28 印度吠陀",
+  "commit": "13e7370227467e8438244987ad4d6728eebbcda9",
+  "concept": {
+   "C-A28-02_二十七位妻子_妻子層_透明.png (en)": "MAHcSgaG-NI",
+   "C-A28-03_盈虧_消瘦層_透明.png (en)": "MAHcSpH99wA",
+   "C-A28-03_盈虧_盈虧層_透明.png (en)": "MAHcStaTu7o"
+  }
  }
 }
