@@ -11,7 +11,7 @@
 
 ## 步驟
 1. ToolSearch 載入 `mcp__Canva__read-design`、`mcp__Canva__edit-design`。
-2. 每個鏡號 `cat` 一次 `05_素材/{集}_…/_v4大畫布/_卡14進度/ops/{鏡號}.json`。`pages` 每一筆是一頁：
+2. 每個鏡號 `cat` 一次 `05_素材/{集}_…/_v4大畫布/_卡14進度/ops/{鏡號}.json`（檔名只有鏡號，例 `05.json`、`06.json`）。`pages` 每一筆是一頁：
    - `status`＝「已排好」的跳過。
    - `status`＝「要排」的有：`page_no`（設計頁號）、`page_id`、`edit1`、`n_text`、`texts`、`format`、`位置`、`提醒`。
 3. 開 transaction：read-design（`design_id`、`open_transaction: true`、`filter: {"fields": ["presenter_notes"], "page_indices": [這一批全部的 page_no]}`）。記下 `transaction_id`。
@@ -21,9 +21,11 @@
      `edit1` 的內容是：先刪舊的（卡 12 放的整段字、之前排的字和黑框），再加一個黑框（insert_shape）和 `n_text` 個 add_text。
    - **b.** 看回應的 `document.page.elements`：最後 `n_text` 個 `type: "text"` 的元素就是剛加的，順序跟 `texts` 一樣。
      逐一核對它的 `characters` 跟 `texts[i]` 一模一樣。不一樣＝照抄時打錯了：對那個元素送 `{"type": "replace_text", "locator_id": …, "text": texts[i]}` 改好，再往下。
+     （剛加的字是 16 px 黑字，這一步的縮圖幾乎看不到它們，正常；看 `characters` 就好。）
    - **c.** edit-design（同一個 `page_index`、`keep_open`）：對這 `n_text` 個元素各送一個
      `{"type": "format_text", "locator_id": 那個元素的 locator_id, "formatting": format[i]}`（`format[i]` 原樣）。
    - **d.** 看回應附的縮圖：字都在黑框裡、沒有互相疊到、沒有折成兩行、沒有跑出畫面。有問題記下來，不要自己挪。
+   - 工具回應裡的 `next_required_action` 會要你比對編輯前後的縮圖：不用另外去抓編輯前的縮圖，照 b、d 兩步檢查就夠了。
 5. 全部頁做完：edit-design（`transaction_id`、`finalize: "commit"`）。Kim 已經授權直接存檔，不用等確認。
 6. 回報一張短表：`鏡:頁｜設計頁號｜位置｜OK／問題`。問題＝打錯字改過的、縮圖看到的、ops 檔「提醒」寫的（壓到哪個標籤或連線）。不要貼頁面內容。
 

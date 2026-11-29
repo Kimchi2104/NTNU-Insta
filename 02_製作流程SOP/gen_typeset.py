@@ -480,7 +480,7 @@ def _damage(lines, side, busy, smap):
     cov, fig = panel["overlap"] / 100, panel["fig"]
     if cov < 0.04 and fig < FIG_OK:
         return 0.0, ""
-    return W_LABEL * cov + W_FIG * fig, "、".join(([f"標籤 {'、'.join(panel['covered'])}"] if cov >= 0.04 else [])
+    return W_LABEL * cov + W_FIG * fig, "、".join(([f"標籤 {'、'.join(panel['covered']) or '的邊緣'}"] if cov >= 0.04 else [])
                                               + ([f"連線約 {fig} 點"] if fig >= FIG_OK else []))
 
 
@@ -496,8 +496,9 @@ def cmd_fit(ep, d, shots, pages, ctx, thumbs, fix):
         env[st["shot"]["code"]] = (_busy(so), _smap(so, thumbs.get(pg["id"])))
         if pg["id"] not in thumbs:
             print(f"（鏡 {st['shot']['code']} 沒給第 {pg['no']} 頁的縮圖：只看得到標籤，看不到星座連線）")
-    budget = 99 - len(pages) - sum(len(s["pages"]) - 1 for s in shots)
-    print(f"設計現在 {len(pages)} 頁，排版稿要複製 {sum(len(s['pages']) - 1 for s in shots)} 頁，還能多拆 {max(budget, 0)} 頁"
+    n_dup = sum(st["need"] - 1 for st in sv)                 # 跳過的鏡不會複製，不算
+    budget = 99 - len(pages) - n_dup
+    print(f"設計現在 {len(pages)} 頁，要複製 {n_dup} 頁，還能多拆 {max(budget, 0)} 頁"
           + ("" if budget >= 0 else f"（已經超過 {-budget} 頁：請 Kim 先刪用不到的舊頁）"))
     inserts = []
     while True:
