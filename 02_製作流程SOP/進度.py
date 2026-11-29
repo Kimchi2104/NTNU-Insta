@@ -123,6 +123,9 @@ def zh_row(ep, title, date_s, status):
     elif "【Canva 待補頁】" in status:                   # 卡 11 做完、Canva 已排過：卡 04 補頁模式
         name = f"{ep} {short}".strip()
         step, nxt = "補頁", f"卡 04｜Sonnet medium｜`集號：{ep}　Canva 設計名：{name}　模式：補頁`"
+    elif "【Canva 待補字】" in status:                   # 設計排好了但頁面上沒有逐字稿的字（10/28 以前建的）：卡 12
+        name = f"{ep} {short}".strip()
+        step, nxt = "補字", f"卡 12｜Sonnet medium｜`集號：{ep}　Canva 設計名：{name}`"
     published = d is not None and d < TODAY          # 過了發布日就當作已播，不管節目表狀態欄有沒有更新
     return dict(ep=ep, title=title, date=d, date_s=d.strftime("%Y/%m/%d") if d else date_s[:12], v=v, kao=kao, n=n,
                 assets=bool(ad), canva=canva, step=step, nxt=nxt, short=short, published=published, status=status,
@@ -238,7 +241,7 @@ def md(zh, en):
     # 現在先做
     out.append("## 現在先做")
     out.append("")
-    claude = [r for r in active if r["step"] in ("①", "⑤", "⑥", "⑦⑧", "加回", "補頁")]
+    claude = [r for r in active if r["step"] in ("①", "⑤", "⑥", "⑦⑧", "加回", "補頁", "補字")]
     send = [r for r in active if r["step"] == "②③"]
     human = [r for r in active if r["step"] == "⑨"]
     for r in claude[:2]:
