@@ -34,28 +34,28 @@
 
 ## Page sequence (what the editor sets in Canva)
 
-`Canva page` = the original page number (Chinese design); `Now` = filled in by the Canva pass after the unused pages are moved to the back. Transitions are Match & Move unless marked. Labels on kept pages: the Sardinian names stay; each Chinese line is replaced by the English in the Note column (from `A-29_標籤對照表.csv`).
+`Canva page` = the original page number (Chinese design); `Now` = where the page sits after Claude moved the unused pages to the back (2026-11-29; unused pages now follow the references page, pages 20–49). Transitions are Match & Move unless marked. Labels on kept pages: the Sardinian names stay; each Chinese line is replaced by the English in the Note column (from `A-29_標籤對照表.csv`).
 
 | Canva page | Now | Chinese page name | Sec to next | Note |
 |---|---|---|---|---|
-| 1 | | 開場字卡 | 3 | Cover: text block replaced with English; second line = the schedule’s hook; EN · EP25 tag |
-| 2 | | 鏡頭01開始 | 3 | E02; the Chinese text card on 2–3 is removed |
-| 3 | | 鏡頭01結束＝鏡頭02開始 | 4 | E02; label 牧人石屋 → the shepherd’s hut; then straight to 6 (pages 4–5, the Chinese map and sheep-count diagram, removed; 3 and 6 are the same frame) |
-| 6 | | 鏡頭02-概念圖收＝鏡頭03開始 | 3 | E03; label as 3 |
-| 7 | | 鏡頭03結束＝鏡頭04開始 | 4 | E03; label as 3 |
-| 8 | | 鏡頭04-中1 | 4 | E04; labels 牧人的小屋 → the shepherd’s hut; 一串葡萄 → a bunch of grapes |
-| 9 | | 鏡頭04結束＝鏡頭05開始 | 3 | E04; label 農夫的鐮刀 → the farmer’s sickle |
-| 10 | | 鏡頭05結束＝鏡頭06開始 | 8 | E05; labels 牧人石屋 → the shepherd’s hut; 石牆＋木枝尖頂 → stone walls, roof of branches |
-| 11 | | 鏡頭06結束＝鏡頭07開始 | 8 | E06; the reference frame P10 shows no S’Udrone label here — if the page has none, add S’Udrone / a bunch of grapes beside the Pleiades (purple, as on page 8) |
-| 12 | | 鏡頭07結束＝鏡頭08開始 | 8 | E07; labels 牧杖 → the shepherds’ sticks; 三個瑪利亞 → the Three Marias |
-| 13 | | 鏡頭08-概念圖1 | 3 | diagram, English (`_概念圖/en/C-A29-02_夏夜牧羊鐘_葡萄層_透明.png`); E08a headline only |
-| 14 | | 鏡頭08-概念圖2 | 3 | diagram, English (+ `C-A29-02_夏夜牧羊鐘_牧杖層_透明.png`); E08b headline only |
-| 15 | | 鏡頭08-概念圖3 | 3 | diagram, English (+ `C-A29-02_夏夜牧羊鐘_晨光層_透明.png`); E08c headline only |
-| 16 | | 鏡頭08-概念圖收＝鏡頭09開始 | 8 | E08; labels as 12; then straight to 21 (pages 17–20 removed: Canis Major “the driver of the sticks”, the steel star, the supper-star Venus diagram) |
-| 21 | | 鏡頭11結束 | 8 | E09; labels 羊圈 → the sheepfold; Capella／小母山羊（拉丁）→ Capella / little she-goat (Latin) |
-| 22 | | 鏡頭12開始 | 8 | E10; label 鐮刀・農人的記號 → the farmer’s sickle; then straight to 47 (pages 23–46 removed: the Seven Brothers, the cross of St Constantine and S’Ardia, the widows’ dance, the deer horn, the straw road, the help-us card, the Taipei look-up card, the Ruelle preview) |
-| 47 | | 端卡（下集見） | 3 | E11 |
-| 48 | | 追蹤頁 | 3 | E12 |
+| 1 | 1 | 開場字卡 | 3 | Cover: text block replaced with English; second line = the schedule’s hook; EN · EP25 tag |
+| 2 | 2 | 鏡頭01開始 | 3 | E02; the Chinese text card on 2–3 is removed |
+| 3 | 3 | 鏡頭01結束＝鏡頭02開始 | 4 | E02; label 牧人石屋 → the shepherd’s hut; then straight to 6 (pages 4–5, the Chinese map and sheep-count diagram, removed; 3 and 6 are the same frame) |
+| 6 | 4 | 鏡頭02-概念圖收＝鏡頭03開始 | 3 | E03; label as 3 |
+| 7 | 5 | 鏡頭03結束＝鏡頭04開始 | 4 | E03; label as 3 |
+| 8 | 6 | 鏡頭04-中1 | 4 | E04; labels 牧人的小屋 → the shepherd’s hut; 一串葡萄 → a bunch of grapes |
+| 9 | 7 | 鏡頭04結束＝鏡頭05開始 | 3 | E04; label 農夫的鐮刀 → the farmer’s sickle |
+| 10 | 8 | 鏡頭05結束＝鏡頭06開始 | 8 | E05; labels 牧人石屋 → the shepherd’s hut; 石牆＋木枝尖頂 → stone walls, roof of branches |
+| 11 | 9 | 鏡頭06結束＝鏡頭07開始 | 8 | E06; the reference frame P10 shows no S’Udrone label here — if the page has none, add S’Udrone / a bunch of grapes beside the Pleiades (purple, as on page 8) |
+| 12 | 10 | 鏡頭07結束＝鏡頭08開始 | 8 | E07; labels 牧杖 → the shepherds’ sticks; 三個瑪利亞 → the Three Marias |
+| 13 | 11 | 鏡頭08-概念圖1 | 3 | diagram, English (`_概念圖/en/C-A29-02_夏夜牧羊鐘_葡萄層_透明.png`); E08a headline only |
+| 14 | 12 | 鏡頭08-概念圖2 | 3 | diagram, English (+ `C-A29-02_夏夜牧羊鐘_牧杖層_透明.png`); E08b headline only |
+| 15 | 13 | 鏡頭08-概念圖3 | 3 | diagram, English (+ `C-A29-02_夏夜牧羊鐘_晨光層_透明.png`); E08c headline only |
+| 16 | 14 | 鏡頭08-概念圖收＝鏡頭09開始 | 8 | E08; labels as 12; then straight to 21 (pages 17–20 removed: Canis Major “the driver of the sticks”, the steel star, the supper-star Venus diagram) |
+| 21 | 15 | 鏡頭11結束 | 8 | E09; labels 羊圈 → the sheepfold; Capella／小母山羊（拉丁）→ Capella / little she-goat (Latin) |
+| 22 | 16 | 鏡頭12開始 | 8 | E10; label 鐮刀・農人的記號 → the farmer’s sickle; then straight to 47 (pages 23–46 removed: the Seven Brothers, the cross of St Constantine and S’Ardia, the widows’ dance, the deer horn, the straw road, the help-us card, the Taipei look-up card, the Ruelle preview) |
+| 47 | 17 | 端卡（下集見） | 3 | E11 |
+| 48 | 18 | 追蹤頁 | 3 | E12 |
 
 Total 87 s (E12 included).
 
@@ -132,4 +132,4 @@ Not adopted:
 - E04 “One book on these stars reads them…” (Gemini §3 note 2, optional): three more words would push E04 to about 2.7 w/s over the 7 s it is on screen; the Chinese 「Bussu 的書」 is only a blurb attribution, so “One book” stays.
 - C-A29-02 straight vs curly quotes (Gemini §3 note 4): diagram artwork, not this script; left to the next time the diagram is exported.
 
-Canva: no English block in `A-29_Canva媒體ID.json`, nothing to replace.
+Canva (placed 2026-11-29): `EN25 A-29 薩丁尼亞` (DAHZrdgMpFI); English text, English diagram layers and translated labels on the 18 kept pages (Now 1–18, then the references page 19); the unused pages 20–49 can be deleted in grid view. Page 11 has no S’Udrone label and page 7 no hut label (not added). Page 48 text is 60 px beside the logo.

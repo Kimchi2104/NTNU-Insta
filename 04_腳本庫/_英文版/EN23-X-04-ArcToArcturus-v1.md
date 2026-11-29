@@ -6,7 +6,7 @@
 | Publish | **2027-04-14 (Wed) 21:00 Taiwan time**: EN23 in `06_發布月曆/節目表_萬國星空_英文版.csv` (mid-April evenings: the Dipper high in the northeast, Arcturus and Spica up in the east) |
 | Length | **67 s** (including the 3 s follow page), 12 beats, ~108 words on screen (no voice-over; text over light music) |
 | Story | One story only: **the star-hop**. Find the Big Dipper, follow the curve of its handle in a big arc to orange Arcturus, then on to blue-white Spica: “arc to Arcturus, spike to Spica”. The arc is real (Mizar, Alkaid, Arcturus and Spica lie almost on one circle; Stellarium has the line built in), and the Greeks named Arcturus the guardian of the bear. Close: where to look this month |
-| Canva | Not made yet. Copy of the Chinese design `X-04 春空導航` (DAHWtcUNUCQ), to be named `EN23 X-04 春空導航` (card 07). Page numbers below are the Chinese design’s numbers (= Chinese 製作表 page + 1; page 1 = cover, 54 = next-episode card, 55 = follow page, as in `_卡04進度/進度.md`). |
+| Canva | Done (card 07): copy `EN23 X-04 沿著斗柄找大角` (DAHZrSlIYCY), 14 pages kept in order at pages 1–14, unused pages moved to the back (page 15 on). Page numbers below are the Chinese design’s numbers (= Chinese 製作表 page + 1; page 1 = cover, 54 = next-episode card, 55 = follow page, as in `_卡04進度/進度.md`). |
 | Opening line | *One sky. Stargazers saw — a path to find the stars.* (= the Chinese 統一開頭「觀星的人看見——一條找星星的路」) |
 | Reading speed | ≤ 2.5 words/sec on every page (max 2.5, E02 and E06; = words in Text ÷ seconds that text is on screen, headline not counted; cover excluded as in EN01) |
 
@@ -35,20 +35,20 @@
 
 | Canva page | Now | Chinese page name | Sec to next | Note |
 |---|---|---|---|---|
-| 1 | | 開場字卡 | 3 | Cover: text block replaced with English; second line = the schedule’s hook; EN · EP23 tag |
-| 2 | | 鏡頭01開始 | 4 | E02 (the X-03 ten-figure flash is not used) |
-| 3 | | 鏡頭01結束＝鏡頭02開始 | 5 | E03; label 北斗七星 → Big Dipper; then the sky slides down the arc to 4 |
-| 4 | | 鏡頭02結束＝鏡頭03開始 | 8 | E04; labels 搖光／開陽／大角 → Alkaid／Mizar／Arcturus; the “three fists = about 30°” hand sketch, if the Chinese design has it, gets the English label “3 fists at arm’s length ≈ 30°” |
-| 5 | | 鏡頭03結束＝鏡頭04開始 | 6 | E05; labels 大角／角宿一 → Arcturus／Spica |
-| 6 | | 鏡頭04結束 | 4 | E06; labels 搖光／開陽／大角／角宿一 → Alkaid／Mizar／Arcturus／Spica |
-| 7 | | 鏡頭04-概念圖1 | 3 | diagram, English (`_概念圖/en/C-X04-01_弧線是真的_星點層_透明.png`); E06b |
-| 8 | | 鏡頭04-概念圖2 | 3 | + `_概念圖/en/C-X04-01_弧線是真的_圓層_透明.png`; E06b |
-| 9 | | 鏡頭04-概念圖3 | 3 | + `_概念圖/en/C-X04-01_弧線是真的_偏差層_透明.png`; E06b |
-| 10 | | 鏡頭04-概念圖收 | 6 | diagram fades; E07; labels as 6 (the Stellarium screenshot of the Chinese version is not used); then the sky moves to 25 (pages 11–24: the Chinese asterisms and the Shiji, the handle clock, the Han-dynasty equinox, removed) |
-| 25 | | 鏡頭08開始 | 7 | E08; labels 守熊的人 → guardian of the bear (under Ἀρκτοῦρος); 牧夫座 → Boötes (under Βοώτης); then **hard cut (no transition)** to 50 (pages 26–49: Hesiod’s dusk, the Sámi bow, the Tukano serpent, the Arabic pair, the Hawaiian canoes, Arcturus on the move, Spica’s light, the Spring Triangle and Diamond, the Taipei 19:30 crescent, removed) |
-| 50 | | 鏡頭14結束 | 9 | E09; labels 大角／角宿一 → Arcturus／Spica; **remove the overlaid card C-X04-06** if the Chinese page 50 still carries it (that card is page 51 in the Chinese design; it is Taipei-only) |
-| 54 | | 端卡（下集見） | 3 | E10 |
-| 55 | | 追蹤頁 | 3 | E11 |
+| 1 | 1 | 開場字卡 | 3 | Cover: text block replaced with English; second line = the schedule’s hook; EN · EP23 tag |
+| 2 | 2 | 鏡頭01開始 | 4 | E02 (the X-03 ten-figure flash is not used) |
+| 3 | 3 | 鏡頭01結束＝鏡頭02開始 | 5 | E03; label 北斗七星 → Big Dipper; then the sky slides down the arc to 4 |
+| 4 | 4 | 鏡頭02結束＝鏡頭03開始 | 8 | E04; labels 搖光／開陽／大角 → Alkaid／Mizar／Arcturus; the “three fists = about 30°” hand sketch, if the Chinese design has it, gets the English label “3 fists at arm’s length ≈ 30°” |
+| 5 | 5 | 鏡頭03結束＝鏡頭04開始 | 6 | E05; labels 大角／角宿一 → Arcturus／Spica |
+| 6 | 6 | 鏡頭04結束 | 4 | E06; labels 搖光／開陽／大角／角宿一 → Alkaid／Mizar／Arcturus／Spica |
+| 7 | 7 | 鏡頭04-概念圖1 | 3 | diagram, English (`_概念圖/en/C-X04-01_弧線是真的_星點層_透明.png`); E06b |
+| 8 | 8 | 鏡頭04-概念圖2 | 3 | + `_概念圖/en/C-X04-01_弧線是真的_圓層_透明.png`; E06b |
+| 9 | 9 | 鏡頭04-概念圖3 | 3 | + `_概念圖/en/C-X04-01_弧線是真的_偏差層_透明.png`; E06b |
+| 10 | 10 | 鏡頭04-概念圖收 | 6 | diagram fades; E07; labels as 6 (the Stellarium screenshot of the Chinese version is not used); then the sky moves to 25 (pages 11–24: the Chinese asterisms and the Shiji, the handle clock, the Han-dynasty equinox, removed) |
+| 25 | 11 | 鏡頭08開始 | 7 | E08; labels 守熊的人 → guardian of the bear (under Ἀρκτοῦρος); 牧夫座 → Boötes (under Βοώτης); then **hard cut (no transition)** to 50 (pages 26–49: Hesiod’s dusk, the Sámi bow, the Tukano serpent, the Arabic pair, the Hawaiian canoes, Arcturus on the move, Spica’s light, the Spring Triangle and Diamond, the Taipei 19:30 crescent, removed) |
+| 50 | 12 | 鏡頭14結束 | 9 | E09; labels 大角／角宿一 → Arcturus／Spica; **remove the overlaid card C-X04-06** if the Chinese page 50 still carries it (that card is page 51 in the Chinese design; it is Taipei-only) |
+| 54 | 13 | 端卡（下集見） | 3 | E10 |
+| 55 | 14 | 追蹤頁 | 3 | E11 |
 
 Total 67 s (E11 included).
 
