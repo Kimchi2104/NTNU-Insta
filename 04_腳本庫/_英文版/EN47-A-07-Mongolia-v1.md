@@ -6,7 +6,7 @@
 | Publish | **2027-04-11 (Sun) 21:00 Taiwan time**: EN47 in `06_發布月曆/節目表_萬國星空_英文版.csv` (Sunday re-run slot; April evenings: the Big Dipper rides high in the northeast) |
 | Length | **80 s** (including the 3 s follow page), 13 beats, ~159 words on screen (no voice-over; text over light music) |
 | Story | One story only: **the Golden Stake**. The Big Dipper is seven old men (or Seven Buddhas); a legend makes them seven orphan brothers whose youngest brother caught the king’s golden arrow and became the Pole Star, Altan Gadas, the tethering post of the steppe. The whole sky turns around it, the seven brothers circling like horses tied to a post |
-| Canva | Not made yet. Copy of the Chinese design `A-07 蒙古` (design ID not recorded in the repo), to be named `EN47 A-07 蒙古` (card 07). Page numbers below are the Chinese design’s numbers (= Chinese 製作表 page + 1; page 1 = cover, 37 = next-episode card, 38 = follow page). **If the Chinese design has no pages 37–38** (end card made inside page 36), put E12 and E13 on two copies of page 36 instead. |
+| Canva | `EN47 A-07 蒙古` (DAHZrZ9J_-E), a copy of the Chinese design. **Placed 2026-11-29**: English text and translated labels on the 15 kept pages, which now sit in order as Canva pages 1–15 (the "Now" column below); page 16 is the credits end card (kept, 片尾); pages 17–40 are unused — delete them in grid view. Page numbers below are the actual numbers in the Canva copy DAHZrZ9J_-E (40 pages; page 9 is a duplicate of 8 and not used; 38 = next-episode card, 39 = follow page, 40 = reference end card, kept last). **If the Chinese design has no pages 37–38** (end card made inside page 36), put E12 and E13 on two copies of page 36 instead. |
 | Opening line | *One sky. Mongolians saw — seven old men.* (= the Chinese 統一開頭) |
 | Reading speed | ≤ 2.5 words/sec on every page (max 2.4, E08; = words in Text ÷ seconds that text is on screen, headline not counted; cover excluded as in EN01) |
 
@@ -22,13 +22,13 @@
 | E04 | 5 | 6 | bottom-right | A legend | Eight orphan brothers saved a queen from a monster. | 1.8 |
 | E05 | 8 | 7 | bottom-right | | The king threw a golden arrow into the sky. The youngest caught it. | 1.6 |
 | E06 | 7 | 8 | bottom-right | | He became the Pole Star. His seven brothers, the Dipper, visit him nightly. | 1.9 |
-| E07 | 7 | 9 | bottom-right | Altan Gadas, the Golden Stake | A gadas is a wooden post driven into the steppe to tether animals. | 1.9 |
-| E08 | 8 | 32 | bottom | Northern sky, this April | The Dipper rides high in the northeast. Extend the bowl’s two outer stars over five times to the stake. | 2.4 |
-| E09 | 7 | 33 | bottom | The whole sky turns | The seven brothers circle the stake all night, like horses tied to a post. | 2.0 |
-| E10 | 7 | 34 | top | | In Ulaanbaatar, the stake stands 48° high. The Dipper never sets: all seven brothers, every night. | 2.3 |
-| E11 | 7 | 36 | top | | In a world on the move, they tied the whole sky to one fixed stake. | 2.1 |
-| E12 | 3 | 37 | endcard | Next Wednesday | Arc to Arcturus: spring star-hopping. | 1.7 |
-| E13 | 3 | 38 | endcard | | Follow for a new sky every week. | 2.3 |
+| E07 | 7 | 10 | bottom-right | Altan Gadas, the Golden Stake | A gadas is a wooden post driven into the steppe to tether animals. | 1.9 |
+| E08 | 8 | 33 | bottom | Northern sky, this April | The Dipper rides high in the northeast. Extend the bowl’s two outer stars over five times to the stake. | 2.4 |
+| E09 | 7 | 34 | bottom | The whole sky turns | The seven brothers circle the stake all night, like horses tied to a post. | 2.0 |
+| E10 | 7 | 35 | top | | In Ulaanbaatar, the stake stands 48° high. The Dipper never sets: all seven brothers, every night. | 2.3 |
+| E11 | 7 | 37 | top | | In a world on the move, they tied the whole sky to one fixed stake. | 2.1 |
+| E12 | 3 | 38 | endcard | Next Wednesday | Arc to Arcturus: spring star-hopping. | 1.7 |
+| E13 | 3 | 39 | endcard | | Follow for a new sky every week. | 2.3 |
 
 ## Page sequence (what the editor sets in Canva)
 
@@ -36,21 +36,21 @@
 
 | Canva page | Now | Chinese page name | Sec to next | Note |
 |---|---|---|---|---|
-| 1 | | 開場字卡 | 3 | Cover: text block replaced with English (the opening line only; the schedule’s hook goes to the caption/thumbnail); EN · EP47 tag |
-| 2 | | 鏡頭01開始 | 3 | E02 |
-| 3 | | 鏡頭01結束 | 4 | E02; the seven lines light up |
-| 4 | | 鏡頭02開始 | 3 | E03; labels 天樞／天璇／天璣／天權／玉衡／開陽／輔／搖光 → Dubhe／Merak／Phecda／Megrez／Alioth／Mizar／Alcor／Alkaid; 七尊佛 → Seven Buddhas; 七位老人 → Seven Old Men (under the Cyrillic) |
-| 5 | | 鏡頭02結束 | 5 | E03; labels as 4 |
-| 6 | | 鏡頭03開始 | 5 | E04; star labels as 4; 金樁 → Golden Stake; 北極星（勾陳一） → Pole Star (Polaris) |
-| 7 | | 鏡頭03結束 | 8 | E05; labels as 6 |
-| 8 | | 鏡頭04開始 | 7 | E06; labels as 6; Алтан гадас stays above “Golden Stake”; the pointer line (blue) appears |
-| 9 | | 鏡頭04結束 | 7 | E07; labels as 8; then the sky moves to 32 (pages 10–31: the zodiac birth stars, the temple table, the moving group, the cross-cultural names, the Milky Way seam and the three deer, removed) |
-| 32 | | 鏡頭13結束 | 8 | E08; Golden Stake centred, no label |
-| 33 | | 長圖轉北盤1＝鏡頭14開始 | 7 | E09; **no transition** from 32 (same frame, strip chart swapped for the north disc); then the disc turns (Match & Move to 34) |
-| 34 | | 鏡頭14結束＝鏡頭15開始 | 7 | E10; mountain at the Ulaanbaatar height (horizon north point Y 1583), whole Dipper above it; Cyrillic labels stay |
-| 36 | | 鏡頭16結束 | 7 | E11; **keep the mountain at the Ulaanbaatar height (Y 1583) as on 34** (the Chinese pages 35–36 raise it to Taipei’s horizon, which sinks the bowl: right for 2 Oct in Taipei, wrong for this text). Page 35 (mountain rising to Taipei) removed |
-| 37 | | 端卡（下集見） | 3 | E12 |
-| 38 | | 追蹤頁 | 3 | E13 |
+| 1 | 1 | 開場字卡 | 3 | Cover: text block replaced with English (the opening line only; the schedule’s hook goes to the caption/thumbnail); EN · EP47 tag |
+| 2 | 2 | 鏡頭01開始 | 3 | E02 |
+| 3 | 3 | 鏡頭01結束 | 4 | E02; the seven lines light up |
+| 4 | 4 | 鏡頭02開始 | 3 | E03; labels 天樞／天璇／天璣／天權／玉衡／開陽／輔／搖光 → Dubhe／Merak／Phecda／Megrez／Alioth／Mizar／Alcor／Alkaid; 七尊佛 → Seven Buddhas; 七位老人 → Seven Old Men (under the Cyrillic) |
+| 5 | 5 | 鏡頭02結束 | 5 | E03; labels as 4 |
+| 6 | 6 | 鏡頭03開始 | 5 | E04; star labels as 4; 金樁 → Golden Stake; 北極星（勾陳一） → Pole Star (Polaris) |
+| 7 | 7 | 鏡頭03結束 | 8 | E05; labels as 6 |
+| 8 | 8 | 鏡頭04開始 | 7 | E06; labels as 6; Алтан гадас stays above “Golden Stake”; the pointer line (blue) appears |
+| 10 | 9 | 鏡頭04結束 | 7 | E07; labels as 8; then the sky moves to 33 (pages 11–32: the zodiac birth stars, the temple table, the moving group, the cross-cultural names, the Milky Way seam and the three deer, removed) |
+| 33 | 10 | 鏡頭13結束 | 8 | E08; Golden Stake centred, no label |
+| 34 | 11 | 長圖轉北盤1＝鏡頭14開始 | 7 | E09; **no transition** from 33 (same frame, strip chart swapped for the north disc); then the disc turns (Match & Move to 35) |
+| 35 | 12 | 鏡頭14結束＝鏡頭15開始 | 7 | E10; mountain at the Ulaanbaatar height (horizon north point Y 1583), whole Dipper above it; Cyrillic labels stay |
+| 37 | 13 | 鏡頭16結束 | 7 | E11; **keep the mountain at the Ulaanbaatar height (Y 1583) as on 35** (the Chinese pages 36–37 raise it to Taipei’s horizon, which sinks the bowl: right for 2 Oct in Taipei, wrong for this text). Page 36 (mountain rising to Taipei) removed |
+| 38 | 14 | 端卡（下集見） | 3 | E12 |
+| 39 | 15 | 追蹤頁 | 3 | E13 |
 
 Total 80 s (E13 included).
 

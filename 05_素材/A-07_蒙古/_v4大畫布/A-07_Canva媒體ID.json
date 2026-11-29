@@ -25,5 +25,11 @@
  "_design": {
   "id": "DAHWs-wm5E8",
   "title": "A-07 蒙古"
+ },
+ "en": {
+  "design_id": "DAHZrZ9J_-E",
+  "design_title": "EN47 A-07 蒙古",
+  "commit": "bb8e27fdfd02ac5cf65849ccc28cc316713e7435",
+  "concept": {}
  }
 }
