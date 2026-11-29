@@ -123,6 +123,12 @@ def zh_row(ep, title, date_s, status):
     elif "【Canva 待補頁】" in status:                   # 卡 11 做完、Canva 已排過：卡 04 補頁模式
         name = f"{ep} {short}".strip()
         step, nxt = "補頁", f"卡 04｜Sonnet medium｜`集號：{ep}　Canva 設計名：{name}　模式：補頁`"
+    elif "【Canva 待排版】" in status:                   # 字要照 Kim 手排的樣子排版：先卡 13 寫排版稿，再卡 14 放進 Canva
+        name = f"{ep} {short}".strip()
+        if glob.glob(P("05_素材", f"{ep}_*", "_v4大畫布", f"{ep}_排版稿.md")):
+            step, nxt = "排版", f"卡 14｜Sonnet medium｜`集號：{ep}　Canva 設計名：{name}`"
+        else:
+            step, nxt = "排版稿", f"卡 13｜Opus medium｜`集號：{ep}`"
     elif "【Canva 待補字】" in status:                   # 設計排好了但頁面上沒有逐字稿的字（10/28 以前建的）：卡 12
         name = f"{ep} {short}".strip()
         step, nxt = "補字", f"卡 12｜Sonnet medium｜`集號：{ep}　Canva 設計名：{name}`"
@@ -241,7 +247,7 @@ def md(zh, en):
     # 現在先做
     out.append("## 現在先做")
     out.append("")
-    claude = [r for r in active if r["step"] in ("①", "⑤", "⑥", "⑦⑧", "加回", "補頁", "補字")]
+    claude = [r for r in active if r["step"] in ("①", "⑤", "⑥", "⑦⑧", "加回", "補頁", "補字", "排版稿", "排版")]
     send = [r for r in active if r["step"] == "②③"]
     human = [r for r in active if r["step"] == "⑨"]
     for r in claude[:2]:
