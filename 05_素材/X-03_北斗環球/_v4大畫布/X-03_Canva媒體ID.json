@@ -39,5 +39,11 @@
     "C-X03-03_赤道邊的北斗_大蛇層_透明.png": "MAHbBoyGlik",
     "C-X03-04_十種人生_圖卡.png": "MAHbBo3App4",
     "C-X03-05_今晚抬頭看_圖卡.png": "MAHbBhkcd18"
+  },
+  "en": {
+    "design_id": "DAHZrUsGbeI",
+    "design_title": "EN22 X-03 一個勺子的十種人生",
+    "commit": "fb48482e8fb731385edf6a4d70b40578348fd769",
+    "concept": {}
   }
 }

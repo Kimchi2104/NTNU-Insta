@@ -23,14 +23,20 @@
 4. 05_素材/{集}_…/_v4大畫布/{EP}_Canva媒體ID.json；EN01 的做法見 04_腳本庫/_英文版/EN01-A-11-Anuta-v1.md 表頭的 Canva 列
 
 要做：
-- **先看副本頁數**（search-designs 的 page_count）。≥ 100 頁的設計連接器開不了 transaction（改不了字），改走**精簡稿**：
-  0. 建精簡稿之前先對頁名：read-design（副本，fields＝["presenter_notes"]，page_indices＝Page sequence 表「Canva page」欄的頁號；不用開 transaction，100 頁以上也讀得到），每頁備註第一行要等於表的「Chinese page name」。對不上就**不要建精簡稿**（建了也是錯的頁），改讀中文原稿同樣幾頁：中文原稿也對不上＝中文設計的頁序有問題（A-23 發生過：工作稿併回時整段倒序），回報「中文原稿頁序不對」和你看到的頁名順序，不要推測成別的原因；只有副本對不上＝副本不是從做完的中文設計複製的，請 Kim 重新複製
+- **先對頁名：頁名為準，表上的頁號只是提示。** read-design（副本，fields＝["presenter_notes"]，全部頁；不用開 transaction，100 頁以上也讀得到），每頁備註第一行就是中文頁名。Page sequence 表每一列，拿「Chinese page name」去找副本裡的那一頁：
+  - 頁號跟表一樣 → 照表。
+  - 頁名在別的頁號（從某一頁起整段差一兩頁）→ **這是正常的，不用問**。表的頁號是照製作表頁＋1 寫的；Kim 手工收尾時會複製一頁來拆字幕、或刪掉一頁，後面的頁號就跟著移（EN47：中文第 9、14 頁是複製頁，鏡頭09結束被刪，第 32 頁以後全部差一頁）。以副本為準：把表的「Canva page」改成實際頁號，Note 欄和 Beats 表「On pages」裡提到的頁號一起改，重跑 gen_en_pages.py，回報寫出改了哪幾列。
+  - 同一個頁名連續兩頁、備註一模一樣（Kim 複製出來拆字幕的）→ 用第一頁，第二頁當不用的頁；英文那一格字多到要拆兩頁才兩頁都用。
+  - 沒有備註的頁（下集見、追蹤我們、參考文獻）照位置認：最後一個鏡頭頁之後依序是下集見、追蹤我們。
+  - **只有兩種情況才停下來回報**：① 表上的頁名在副本裡找不到 → 列出缺的頁名；② 頁名都在，但整段倒著排 → 改讀中文原稿同樣幾頁，中文原稿也倒＝中文設計的頁序有問題（A-23 發生過：工作稿併回時整段倒序），只有副本倒＝副本複製錯。回報看到的頁名順序，不要推測成別的原因。
+- **再看副本頁數**（search-designs 的 page_count）。≥ 100 頁的設計連接器開不了 transaction（改不了字），改走**精簡稿**：
+  0. 上一步頁名對好、表的頁號改成實際頁號之後才建精簡稿（頁號沒對過就建，抽出來的會是錯的頁）
   1. 用 merge-designs（type＝create_new_design，title＝「{設計名}（精簡）」），一個 insert_pages：source 是那份副本，page_numbers 只列 Page sequence 表「Canva page」欄有的頁，照表的順序。這是另開一份新設計，不刪頁、不動原副本
   2. 對精簡稿開 transaction，拿每頁備註裡的中文頁名對 Page sequence 表的「Chinese page name」，頁數與順序都要一致。對不上就停下來回報（表示副本的頁序跟中文設計不同），不要硬做。備註或秒數沒帶過來的話，備註照表重寫，秒數列進收尾清單
   3. 之後全部在精簡稿上做。它的頁號就是表的列序，直接填進 Now 欄；裡面沒有不用的頁，所以不用移頁，Kim 也不用刪尾頁
   4. 媒體ID.json 的 en.design_id 寫精簡稿的 ID，另記 en.source_design_id＝原副本。回報寫明成品是精簡稿（附連結）、原副本可以刪
   5. merge-designs 做不出來 → 回報 Page sequence 表沒用到的頁號（寫成範圍），請 Kim 在格狀檢視刪到 99 頁以內再繼續
-- 副本 < 100 頁：read-design 開 transaction（大型輸出會存成檔案，用 python 解析）；對照 Page sequence 表決定每頁去留
+- 副本 < 100 頁：read-design 開 transaction（大型輸出會存成檔案，用 python 解析）；照對好頁名的 Page sequence 表決定每頁去留
 - 英文概念圖 upload-asset-from-url（commit SHA 的 raw 連結）→ 該頁 update_fill＋crop_media 0/0/1032/1032
 - 封面照版型第四節，文字＝英文節目表該列的「英文標題」＋「英文鉤子」；內容頁 add_text＋format_text（字卡 72 px 粗體、字幕 44 px、窄框 38–40 px，座標照放置規格第四節）；中譯標籤 replace_text 成英文（＋resize_element、position_element 對回星點）；「下集見」＝英文節目表裡**發布日排在本集之後的那一集**的英文標題＋鉤子（通常是 EN{nn+1}；節慶集前後不照編號，以發布日為準），追蹤我們改英文，參考文獻保留——這三頁不用問，直接改，改了什麼寫進回報；每頁備註改英文（EN{nn} p{原頁號} 頁名 — 到下一頁幾秒 — 這頁的文字）
 - 不用的頁全部 reorder_page 到最後一張保留頁之後；再用 design_content 讀回頁序（presenter_notes 在 transaction 裡可能是舊的，不能拿來比）
