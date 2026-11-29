@@ -6,7 +6,7 @@
 | Publish | **2027-05-09 (Sun) 21:00 Taiwan time**: EN37 in `06_發布月曆/節目表_萬國星空_英文版.csv` (a Sunday extra for an already-aired episode, moved up from 7/21 so that all three enclosures are up in the evening) |
 | Length | **89 s** (including the 3 s follow page), 16 beats, ~190 words on screen (no voice-over; text over light music) |
 | Story | One story only: **the sky as an imperial city**. At the center the whole sky turns around a palace, Ziwei, which gave the Forbidden City its name; two walls, the five Pole stars, one of them “the Emperor”. Twist: today’s Pole Star was not his star — the axis wobbles, the Emperor has moved. Outside: a government (Taiwei, with Leo’s tail as an emperor’s seat) and a market (Tianshi). Close: palace, government, market — and all three are up in early May |
-| Canva | Copy of the Chinese A-02 design `A-02 三垣` (DAHTM_BMEZY, 90 pages): **`EN37 A-02 三垣` already exists** (DAHZrXhswq8, 90 pages, made 2026-11 by the school account) — card 07 works in that copy. The aired design has no page names or speaker notes, so the “Chinese page name” column below is a description of what is on the page (read with the Canva connector 2026-11-24). Page 1 = cover, 60 = next-episode card, 61 = follow page, 62–90 = credits and references (unused). The aired design is not the v4 format: there is no 製作表, no label table, and some labels are text elements on the page (translated in the Note column). No concept diagram is used. |
+| Canva | Copy of the Chinese A-02 design `A-02 三垣` (DAHTM_BMEZY, 90 pages): **`EN37 A-02 三垣` already exists** (DAHZrXhswq8, 90 pages, made 2026-11 by the school account) — card 07 works in that copy. **Placed 2026-11-29** on the 17 kept pages, now Canva pages 1–17 (the “Now” column below); pages 18–62 are unused — delete them in grid view. The aired design has no page names or speaker notes, so the “Chinese page name” column below is a description of what is on the page (read with the Canva connector 2026-11-24). Page 1 = cover, 60 = next-episode card, 61 = follow page, 62–90 = credits and references (unused). The aired design is not the v4 format: there is no 製作表, no label table, and some labels are text elements on the page (translated in the Note column). No concept diagram is used. |
 | Opening line | *One sky. The Chinese saw — a Forbidden City in the sky.* (= the Chinese 統一開頭「同一片星空，中國人看見——天上的紫禁城」) |
 | Reading speed | ≤ 2.5 words/sec on every page (max 2.4, E07; = words in Text ÷ seconds that text is on screen, headline not counted; cover excluded as in EN01) |
 
@@ -39,23 +39,23 @@
 
 | Canva page | Now | Chinese page name | Sec to next | Note |
 |---|---|---|---|---|
-| 1 | | 開場字卡（同一片星空，中國古代看見——天上的紫禁城） | 3 | Cover: text block replaced with English (the opening line only; the hook goes to the caption/thumbnail); EN · EP37 tag. Pages 2–3 (spin without text) removed: hard cut to 4 |
-| 4 | | 北天星盤：上集一條龍…整片星空繞著它轉 | 5 | E02 |
-| 8 | | 紫微垣：天皇大帝的宮城、紫禁城的來源 | 7 | E03 (pages 5–7, the seven-cultures “this star does not move” cards and the 古中國 bridge, removed); label 紫微垣 → the Ziwei Enclosure; delete the Chinese 「紫」「紫禁」 text pieces |
-| 9 | | 紫微左垣・紫微右垣（兩道牆） | 5 | E04; labels 紫微左垣／紫微右垣 → Left Wall／Right Wall; delete the 15 wall-star names (少衛、上宰、右樞 …) |
-| 10 | | 北極五星：「帝」 | 6 | E05; delete the Chinese caption (it says 中間那顆就叫「帝」 — **wrong**, Di is the second star); labels 帝（北極二） → Di, “the Emperor”; 北極五星 → the five Pole stars; delete 太子／庶子／后宮／天樞／勾陳一／勾陳／天皇大帝／四輔. Then hard cut to 18 (pages 11–17: Gouchen, Tianhuang Dadi and the Four Advisers, the canopy, the bed and guest house, the kitchens, the officials, removed) |
-| 18 | | 現在最靠近北天極的是勾陳一 | 5 | E06; labels 勾陳一 Polaris（今 北極星） → Polaris (today’s Pole Star); 北天極 → north celestial pole; delete the second 勾陳一 |
-| 19 | | 漢代最接近的是北極二「帝」 | 5 | E07; delete the Chinese caption (“in the Han dynasty” is not what the script says); labels 北極二 Kochob（帝） → Kochab (Di, “the Emperor”) — note the Chinese label misspells Kochob; Polaris as 18; **delete** 天龍座α Thuban（右樞） on 19 and 21 (the 4,700-year Thuban step is not in the script); then straight to 21 (page 20, the Thuban step, removed) |
-| 21 | | 地軸兩萬六千年繞一圈——天帝搬過好幾次家 | 6 | E08; labels as 19; then hard cut to 27 (pages 22–26, the Dipper as the Emperor’s chariot, the Dipper in other cultures and the pan, removed) |
-| 27 | | 皇宮之外還有兩座城：太微垣 | 6 | E09; label 太微垣 → the Taiwei Enclosure; delete 往東走 (direction on the disc; not in the English) |
-| 29 | | 太微垣：正中央是五帝座 | 5 | E10; label 五帝座 → Thrones of the Five Emperors; then straight to 33 (pages 30–32: the Three Dukes and Nine Ministers, the guards, the Lingtai observatory, removed) |
-| 33 | | 太微垣全圖（兩垣＋垣內星官） | 3 | E11; labels 太微左垣／太微右垣 → Left Wall／Right Wall; 五帝座 → Thrones of the Five Emperors; delete the wall-star names and 三公／九卿／郎衛／常陳／虎賁／明堂／天牢／靈臺 |
-| 34 | | Denebola 的跨文化名字 | 5 | E11; keep 西方 Denebola 獅子的尾巴 → In the West: Denebola, the lion’s tail; **delete** the Arabic and Romanian names (變天之星、al-Sarfah、Dhanab al-Asad、阿拔斯王朝、影響、Calul) — not in the script; then hard cut to 35 |
-| 35 | | 第三座城最熱鬧：天市垣 | 7 | E12; label 天市垣 → the Tianshi Enclosure; delete 往西走; then hard cut to 48 (pages 36–47: market tower, shops, measures, the full map, the Corona Borealis cards, Guansuo and Qigong, and the 皇宮／政府／市集 cards, removed) |
-| 48 | | 三垣加二十八宿，一共三十一個天區 | 6 | E13 (the headline carries 皇宮／政府／市集 from pages 45–47) |
-| 50 | | 整座人間被搬到天上，繞著北極慢慢轉 | 9 | E14 (page 49, the Suzhou planisphere numbers, removed); the disc here is the full northern sky: it is not drawn for 21:30, so the editor may rotate nothing — the text alone carries the look-up; then hard cut to 60 (pages 51–59, empty transition pages, removed) |
-| 60 | | 端卡（下週五：玄武） | 3 | E15 (replaces 下週五／我們走進星空的正中央／玄武：馱著洛書上天的龜蛇) |
-| 61 | | 追蹤頁 | 3 | E16 (the three ntnu_astronomy handles stay) |
+| 1 | 1 | 開場字卡（同一片星空，中國古代看見——天上的紫禁城） | 3 | Cover: text block replaced with English (the opening line only; the hook goes to the caption/thumbnail); EN · EP37 tag. Pages 2–3 (spin without text) removed: hard cut to 4 |
+| 4 | 2 | 北天星盤：上集一條龍…整片星空繞著它轉 | 5 | E02 |
+| 8 | 3 | 紫微垣：天皇大帝的宮城、紫禁城的來源 | 7 | E03 (pages 5–7, the seven-cultures “this star does not move” cards and the 古中國 bridge, removed); label 紫微垣 → the Ziwei Enclosure; delete the Chinese 「紫」「紫禁」 text pieces |
+| 9 | 4 | 紫微左垣・紫微右垣（兩道牆） | 5 | E04; labels 紫微左垣／紫微右垣 → Left Wall／Right Wall; delete the 15 wall-star names (少衛、上宰、右樞 …) |
+| 10 | 5 | 北極五星：「帝」 | 6 | E05; delete the Chinese caption (it says 中間那顆就叫「帝」 — **wrong**, Di is the second star); labels 帝（北極二） → Di, “the Emperor”; 北極五星 → the five Pole stars; delete 太子／庶子／后宮／天樞／勾陳一／勾陳／天皇大帝／四輔. Then hard cut to 18 (pages 11–17: Gouchen, Tianhuang Dadi and the Four Advisers, the canopy, the bed and guest house, the kitchens, the officials, removed) |
+| 18 | 6 | 現在最靠近北天極的是勾陳一 | 5 | E06; labels 勾陳一 Polaris（今 北極星） → Polaris (today’s Pole Star); 北天極 → north celestial pole; delete the second 勾陳一 |
+| 19 | 7 | 漢代最接近的是北極二「帝」 | 5 | E07; delete the Chinese caption (“in the Han dynasty” is not what the script says); labels 北極二 Kochob（帝） → Kochab (Di, “the Emperor”) — note the Chinese label misspells Kochob; Polaris as 18; **delete** 天龍座α Thuban（右樞） on 19 and 21 (the 4,700-year Thuban step is not in the script); then straight to 21 (page 20, the Thuban step, removed) |
+| 21 | 8 | 地軸兩萬六千年繞一圈——天帝搬過好幾次家 | 6 | E08; labels as 19; then hard cut to 27 (pages 22–26, the Dipper as the Emperor’s chariot, the Dipper in other cultures and the pan, removed) |
+| 27 | 9 | 皇宮之外還有兩座城：太微垣 | 6 | E09; label 太微垣 → the Taiwei Enclosure; delete 往東走 (direction on the disc; not in the English) |
+| 29 | 10 | 太微垣：正中央是五帝座 | 5 | E10; label 五帝座 → Thrones of the Five Emperors; then straight to 33 (pages 30–32: the Three Dukes and Nine Ministers, the guards, the Lingtai observatory, removed) |
+| 33 | 11 | 太微垣全圖（兩垣＋垣內星官） | 3 | E11; labels 太微左垣／太微右垣 → Left Wall／Right Wall; 五帝座 → Thrones of the Five Emperors; delete the wall-star names and 三公／九卿／郎衛／常陳／虎賁／明堂／天牢／靈臺 |
+| 34 | 12 | Denebola 的跨文化名字 | 5 | E11; keep 西方 Denebola 獅子的尾巴 → In the West: Denebola, the lion’s tail; **delete** the Arabic and Romanian names (變天之星、al-Sarfah、Dhanab al-Asad、阿拔斯王朝、影響、Calul) — not in the script; then hard cut to 35 |
+| 35 | 13 | 第三座城最熱鬧：天市垣 | 7 | E12; label 天市垣 → the Tianshi Enclosure; delete 往西走; then hard cut to 48 (pages 36–47: market tower, shops, measures, the full map, the Corona Borealis cards, Guansuo and Qigong, and the 皇宮／政府／市集 cards, removed) |
+| 48 | 14 | 三垣加二十八宿，一共三十一個天區 | 6 | E13 (the headline carries 皇宮／政府／市集 from pages 45–47) |
+| 50 | 15 | 整座人間被搬到天上，繞著北極慢慢轉 | 9 | E14 (page 49, the Suzhou planisphere numbers, removed); the disc here is the full northern sky: it is not drawn for 21:30, so the editor may rotate nothing — the text alone carries the look-up; then hard cut to 60 (pages 51–59, empty transition pages, removed) |
+| 60 | 16 | 端卡（下週五：玄武） | 3 | E15 (replaces 下週五／我們走進星空的正中央／玄武：馱著洛書上天的龜蛇) |
+| 61 | 17 | 追蹤頁 | 3 | E16 (the three ntnu_astronomy handles stay) |
 
 Total 89 s (E16 included).
 

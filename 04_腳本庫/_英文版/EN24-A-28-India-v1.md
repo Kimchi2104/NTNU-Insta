@@ -35,27 +35,27 @@
 
 ## Page sequence (what the editor sets in Canva)
 
-`Canva page` = the original page number (Chinese design); `Now` = filled in by the Canva pass after the unused pages are moved to the back. Transitions are Match & Move unless marked. Labels on kept pages: the IAST names (Svātī, Citrā, Rohiṇī) stay; each Chinese line is replaced by the English in the Note column (from `A-28_標籤對照表.csv`).
+`Canva page` = the original page number (Chinese design); `Now` = page number after the unused pages were moved to the back (EN24 copy `DAHZrZ2X6kY`, kept pages 1–17, credits page 18 kept, 38 unused pages after it). Transitions are Match & Move unless marked. Labels on kept pages: the IAST names (Svātī, Citrā, Rohiṇī) stay; each Chinese line is replaced by the English in the Note column (from `A-28_標籤對照表.csv`).
 
 | Canva page | Now | Chinese page name | Sec to next | Note |
 |---|---|---|---|---|
-| 1 | | 開場字卡 | 3 | Cover: text block replaced with English (the opening line only; the schedule’s hook goes to the caption/thumbnail, not on the cover); EN · EP24 tag |
-| 2 | | 鏡頭01開始 | 7 | E02; the Chinese text card is removed; labels 大角 → Arcturus, 角宿一 → Spica; then straight to 4 (page 3, the zoom-in end, removed: its Svātī label sits in the top text box) |
-| 4 | | 鏡頭02開始 | 4 | E03; the 27 numbered mansion labels (IAST) stay |
-| 5 | | 鏡頭02結束 | 8 | E04 |
-| 6 | | 鏡頭03開始 | 3 | **hard cut** to Aldebaran; E05; label 紅色的那位 → the red one |
-| 7 | | 鏡頭03結束 | 5 | E05; label as 6 |
-| 8 | | 鏡頭03-概念圖 | 3 | diagram, English (`_概念圖/en/C-A28-02_二十七位妻子_妻子層_透明.png`); E06 headline only |
-| 9 | | 鏡頭03-概念圖收＝鏡頭04開始 | 7 | E07; label as 6 (page 10, the Chinese “went home” diagram, removed; 9 and 11 are the same frame) |
-| 11 | | 鏡頭04-概念圖收＝鏡頭05開始 | 7 | E08; label as 6; then zoom out to 12 |
-| 12 | | 鏡頭05結束 | 5 | E09; label 畢宿五 → Aldebaran (page 13, the Chinese “thinner” diagram, removed; 12 and 14 are the same frame) |
-| 14 | | 鏡頭05-概念圖收＝鏡頭06開始 | 7 | E10; label as 12; then straight to 16 (page 15, the wane layer alone, removed) |
-| 16 | | 鏡頭06-概念圖2 | 4 | diagram, English (`_概念圖/en/C-A28-03_盈虧_消瘦層_透明.png` + `C-A28-03_盈虧_盈虧層_透明.png`, both layers); E11 headline only |
-| 17 | | 鏡頭06-概念圖收＝鏡頭07開始 | 8 | E12; label as 12 |
-| 36 | | 鏡頭14開始 | 4 | **hard cut** (pages 18–35 removed: Somnāth, the 33 daughters, the four bright stars, Rohiṇī’s 2018–2033 gap, the wedding hymn, tonight’s Moon in Maghā); E13; labels 角宿一 → Spica, 下週二 4/20 的月亮 → Moon, 20 April |
-| 37 | | 鏡頭14結束 | 8 | E14; labels as 36; then straight to 54 (pages 38–53 removed: the Chinese month card, precession, the two zodiacs, the Taipei look-up, the Sardinia preview) |
-| 54 | | 端卡（下集見） | 3 | E15 |
-| 55 | | 追蹤頁 | 3 | E16 |
+| 1 | 1 | 開場字卡 | 3 | Cover: text block replaced with English (the opening line only; the schedule’s hook goes to the caption/thumbnail, not on the cover); EN · EP24 tag |
+| 2 | 2 | 鏡頭01開始 | 7 | E02; the Chinese text card is removed; labels 大角 → Arcturus, 角宿一 → Spica; then straight to 4 (page 3, the zoom-in end, removed: its Svātī label sits in the top text box) |
+| 4 | 3 | 鏡頭02開始 | 4 | E03; the 27 numbered mansion labels (IAST) stay |
+| 5 | 4 | 鏡頭02結束 | 8 | E04 |
+| 6 | 5 | 鏡頭03開始 | 3 | **hard cut** to Aldebaran; E05; label 紅色的那位 → the red one |
+| 7 | 6 | 鏡頭03結束 | 5 | E05; label as 6 |
+| 8 | 7 | 鏡頭03-概念圖 | 3 | diagram, English (`_概念圖/en/C-A28-02_二十七位妻子_妻子層_透明.png`); E06 headline only |
+| 9 | 8 | 鏡頭03-概念圖收＝鏡頭04開始 | 7 | E07; label as 6 (page 10, the Chinese “went home” diagram, removed; 9 and 11 are the same frame) |
+| 11 | 9 | 鏡頭04-概念圖收＝鏡頭05開始 | 7 | E08; label as 6; then zoom out to 12 |
+| 12 | 10 | 鏡頭05結束 | 5 | E09; label 畢宿五 → Aldebaran (page 13, the Chinese “thinner” diagram, removed; 12 and 14 are the same frame) |
+| 14 | 11 | 鏡頭05-概念圖收＝鏡頭06開始 | 7 | E10; label as 12; then straight to 16 (page 15, the wane layer alone, removed) |
+| 16 | 12 | 鏡頭06-概念圖2 | 4 | diagram, English (`_概念圖/en/C-A28-03_盈虧_消瘦層_透明.png` + `C-A28-03_盈虧_盈虧層_透明.png`, both layers); E11 headline only |
+| 17 | 13 | 鏡頭06-概念圖收＝鏡頭07開始 | 8 | E12; label as 12 |
+| 36 | 14 | 鏡頭14開始 | 4 | **hard cut** (pages 18–35 removed: Somnāth, the 33 daughters, the four bright stars, Rohiṇī’s 2018–2033 gap, the wedding hymn, tonight’s Moon in Maghā); E13; labels 角宿一 → Spica, 下週二 4/20 的月亮 → Moon, 20 April |
+| 37 | 15 | 鏡頭14結束 | 8 | E14; labels as 36; then straight to 54 (pages 38–53 removed: the Chinese month card, precession, the two zodiacs, the Taipei look-up, the Sardinia preview) |
+| 54 | 16 | 端卡（下集見） | 3 | E15 |
+| 55 | 17 | 追蹤頁 | 3 | E16 |
 
 Total 89 s (E16 included).
 
