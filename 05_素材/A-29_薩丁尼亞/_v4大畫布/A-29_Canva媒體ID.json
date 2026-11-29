@@ -51,5 +51,15 @@
   "狀態": "完成（待手工收尾）",
   "頁序": "1 封面｜2–46 內容頁 1–45｜47 下集見｜48 追蹤我們｜49 參考文獻｜50 製作團隊｜51 鳴謝｜52–77 舊參考文獻頁（26 頁，待刪）"
  },
- "design_pages_final": 77
+ "design_pages_final": 77,
+ "en": {
+  "design_id": "DAHZrdgMpFI",
+  "design_title": "EN25 A-29 薩丁尼亞",
+  "commit": "bb8e27fdfd02ac5cf65849ccc28cc316713e7435",
+  "concept": {
+   "C-A29-02_夏夜牧羊鐘_葡萄層_透明.png": "MAHcSmpM4PQ",
+   "C-A29-02_夏夜牧羊鐘_牧杖層_透明.png": "MAHcSoGFeCA",
+   "C-A29-02_夏夜牧羊鐘_晨光層_透明.png": "MAHcSmsS_ho"
+  }
+ }
 }
