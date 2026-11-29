@@ -20,3 +20,6 @@ __pycache__/
 # Antigravity 的工作檔與重建出來的舊草稿（交件只在 04_腳本庫/_審稿/）
 .agents/
 04_腳本庫/_英文版/*-EN-script-draft.md
+
+# 排版預覽：只留總表，逐頁大圖用 gen_typeset.py --preview 隨時重出
+05_素材/*/_v4大畫布/_排版預覽/*_[0-9][0-9]_[0-9]*.png
