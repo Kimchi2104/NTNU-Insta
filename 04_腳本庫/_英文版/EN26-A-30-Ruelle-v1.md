@@ -37,21 +37,21 @@
 
 | Canva page | Now | Chinese page name | Sec to next | Note |
 |---|---|---|---|---|
-| 1 | | 開場字卡 | 3 | Cover: text block replaced with English; second line = the hook (*Who drew the lines in your star app?*); EN · EP26 tag |
-| 2 | | 鏡頭01開始＝鏡頭01b開始 | 3 | E02; **delete** the green Sa Frache lines (L7) and both labels (L14: Sa Frache／鐮刀（上週・薩丁尼亞）), so this page shows the stars only; the Chinese text card is removed |
-| 3 | | 鏡頭01b結束＝鏡頭02開始 | 3 | E02; the default (white) lines appear; label Stellarium 預設的獅子 → Stellarium’s default Leo |
-| 4 | | 鏡頭02結束＝鏡頭03開始 | 9 | E03; corner label 「IAU 國際天文學聯合會」 → IAU = International Astronomical Union; IAU names 獅子／小獅／六分儀／長蛇／巨爵／室女／后髮／大熊／烏鴉／唧筒／獵犬／船帆／半人馬 → Leo／Leo Minor／Sextans／Hydra／Crater／Virgo／Coma Berenices／Ursa Major／Corvus／Antlia／Canes Venatici／Vela／Centaurus |
-| 5 | | 鏡頭03結束＝鏡頭03b開始 | 7 | E04; label Stellarium 預設：10 條 → Stellarium default: 10 lines |
-| 6 | | 鏡頭03b結束＝鏡頭03c開始 | 4 | E05; label H. A. Rey：18 條 → H. A. Rey: 18 lines |
-| 7 | | 鏡頭03c結束＝鏡頭04開始＝鏡頭05開始＝鏡頭06開始 | 7 | E06; label Ruelle 1786：32 條 → Ruelle 1786: 32 lines |
-| 8 | | 鏡頭06結束＝鏡頭07開始 | 8 | E07; keep the French names; Chinese under them 獅子座／室女座／巨爵座／烏鴉座／長蛇座／巨蟹座／后髮座／大熊座／南船座 → Leo／Virgo／Crater／Corvus／Hydra／Cancer／Coma Berenices／Ursa Major／Argo Navis |
-| 9 | | 鏡頭07結束 | 9 | E08; labels 小獅座的五顆星／今天屬於小獅座 → five stars／today in Leo Minor; Le Lion stays; then **hard cut** to 14 (pages 10–13, the vanished constellations and Bharaṇī, removed) |
-| 14 | | 鏡頭09開始 | 9 | E09; Chinese under the French names 獅子座／巨爵座／烏鴉座／后髮座 → Leo／Crater／Corvus／Coma Berenices; then the sky moves to 20 (pages 15–19, the timeline diagram, Dunhuang, Bucur and the 1,802-figure diagrams, removed; 14 and 19 are the same frame) |
-| 20 | | 鏡頭13開始 | 6 | E10; labels 獅子座／室女座／牧夫座 → Leo／Virgo／Boötes; 白：Stellarium 預設／藍：H. A. Rey／琥珀：Ruelle 1786 → white: Stellarium default／blue: H. A. Rey／amber: Ruelle 1786 |
-| 21 | | 鏡頭14開始 | 8 | E11; labels 火星（別連進去） → Mars (don’t connect it); 軒轅十四 → Regulus; 獅子座：頭頂 → Leo (drop 頭頂: overhead is true for Taiwan, not 40° N); 巨爵座 → Crater; 最亮 3.6 等・要暗處 → brightest mag 3.6: find a dark sky; 烏鴉座 → Corvus; 角宿一 → Spica |
-| 23 | | 鏡頭14-概念圖收 | 7 | E12; labels as 21 (page 22, the Taipei 4/30 look-up card, removed; 21 and 23 are the same frame); then straight to 26 (pages 24–25, the Chinese next-episode sky, removed) |
-| 26 | | 端卡（下集見） | 3 | E13 |
-| 27 | | 追蹤頁 | 3 | E14 |
+| 1 | 1 | 開場字卡 | 3 | Cover: text block replaced with English; second line = the hook (*Who drew the lines in your star app?*); EN · EP26 tag |
+| 2 | 2 | 鏡頭01開始＝鏡頭01b開始 | 3 | E02; **delete** the green Sa Frache lines (L7) and both labels (L14: Sa Frache／鐮刀（上週・薩丁尼亞）), so this page shows the stars only; the Chinese text card is removed |
+| 3 | 3 | 鏡頭01b結束＝鏡頭02開始 | 3 | E02; the default (white) lines appear; label Stellarium 預設的獅子 → Stellarium’s default Leo |
+| 4 | 4 | 鏡頭02結束＝鏡頭03開始 | 9 | E03; corner label 「IAU 國際天文學聯合會」 → IAU = International Astronomical Union; IAU names 獅子／小獅／六分儀／長蛇／巨爵／室女／后髮／大熊／烏鴉／唧筒／獵犬／船帆／半人馬 → Leo／Leo Minor／Sextans／Hydra／Crater／Virgo／Coma Berenices／Ursa Major／Corvus／Antlia／Canes Venatici／Vela／Centaurus |
+| 5 | 5 | 鏡頭03結束＝鏡頭03b開始 | 7 | E04; label Stellarium 預設：10 條 → Stellarium default: 10 lines |
+| 6 | 6 | 鏡頭03b結束＝鏡頭03c開始 | 4 | E05; label H. A. Rey：18 條 → H. A. Rey: 18 lines |
+| 7 | 7 | 鏡頭03c結束＝鏡頭04開始＝鏡頭05開始＝鏡頭06開始 | 7 | E06; label Ruelle 1786：32 條 → Ruelle 1786: 32 lines |
+| 8 | 8 | 鏡頭06結束＝鏡頭07開始 | 8 | E07; keep the French names; Chinese under them 獅子座／室女座／巨爵座／烏鴉座／長蛇座／巨蟹座／后髮座／大熊座／南船座 → Leo／Virgo／Crater／Corvus／Hydra／Cancer／Coma Berenices／Ursa Major／Argo Navis |
+| 9 | 9 | 鏡頭07結束 | 9 | E08; labels 小獅座的五顆星／今天屬於小獅座 → five stars／today in Leo Minor; Le Lion stays; then **hard cut** to 14 (pages 10–13, the vanished constellations and Bharaṇī, removed) |
+| 14 | 10 | 鏡頭09開始 | 9 | E09; Chinese under the French names 獅子座／巨爵座／烏鴉座／后髮座 → Leo／Crater／Corvus／Coma Berenices; then the sky moves to 20 (pages 15–19, the timeline diagram, Dunhuang, Bucur and the 1,802-figure diagrams, removed; 14 and 19 are the same frame) |
+| 20 | 11 | 鏡頭13開始 | 6 | E10; labels 獅子座／室女座／牧夫座 → Leo／Virgo／Boötes; 白：Stellarium 預設／藍：H. A. Rey／琥珀：Ruelle 1786 → white: Stellarium default／blue: H. A. Rey／amber: Ruelle 1786 |
+| 21 | 12 | 鏡頭14開始 | 8 | E11; labels 火星（別連進去） → Mars (don’t connect it); 軒轅十四 → Regulus; 獅子座：頭頂 → Leo (drop 頭頂: overhead is true for Taiwan, not 40° N); 巨爵座 → Crater; 最亮 3.6 等・要暗處 → brightest mag 3.6: find a dark sky; 烏鴉座 → Corvus; 角宿一 → Spica |
+| 23 | 13 | 鏡頭14-概念圖收 | 7 | E12; labels as 21 (page 22, the Taipei 4/30 look-up card, removed; 21 and 23 are the same frame); then straight to 26 (pages 24–25, the Chinese next-episode sky, removed) |
+| 26 | 14 | 端卡（下集見） | 3 | E13 |
+| 27 | 15 | 追蹤頁 | 3 | E14 |
 
 Total 89 s (E14 included).
 
@@ -131,4 +131,4 @@ Not adopted:
 
 Gemini’s section 3 notes: (1) hemisphere: see 7; (2) the IAU corner label: added to the page 4 note, to be placed if the Chinese page has the corner text; (3) dash: see above.
 
-Canva: no English block in `A-30_Canva媒體ID.json`, nothing to replace.
+Canva: English copy `EN26 A-30 呂埃勒` (DAHZrUx-xZI), 16 pages kept (`Now` column), unused pages moved to the back (pages 17–28). `A-30_Canva媒體ID.json` now has an `en` block.
