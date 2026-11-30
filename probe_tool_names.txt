@@ -1,0 +1,14 @@
+mcp__bf7c680d-5fdc-5ef4-b4a0-abadb619bf0a__create_session
+mcp__bf7c680d-5fdc-5ef4-b4a0-abadb619bf0a__get_session
+mcp__bf7c680d-5fdc-5ef4-b4a0-abadb619bf0a__set_session_title
+mcp__dd19905b-a908-45b2-bd58-ade674963b6c__edit-design
+mcp__dd19905b-a908-45b2-bd58-ade674963b6c__merge-designs
+mcp__dd19905b-a908-45b2-bd58-ade674963b6c__read-design
+mcp__dd19905b-a908-45b2-bd58-ade674963b6c__search-designs
+mcp__github__create_pull_request
+mcp__github__merge_pull_request
+
+# 一開始就有、不用 ToolSearch 的 mcp__ 工具
+mcp__1a59c906-04da-521d-bda7-7f71b9f9e01c__batch
+mcp__1a59c906-04da-521d-bda7-7f71b9f9e01c__guide
+mcp__1a59c906-04da-521d-bda7-7f71b9f9e01c__update
