@@ -23,7 +23,7 @@
      逐一核對它的 `characters` 跟 `texts[i]` 一模一樣。不一樣＝照抄時打錯了：對那個元素送 `{"type": "replace_text", "locator_id": …, "text": texts[i]}` 改好，再往下。
      （剛加的字是 16 px 黑字，這一步的縮圖幾乎看不到它們，正常；看 `characters` 就好。）
    - **c.** edit-design（同一個 `page_index`、`keep_open`）：對這 `n_text` 個元素各送一個
-     `{"type": "format_text", "locator_id": 那個元素的 locator_id, "formatting": format[i]}`（`format[i]` 原樣）。
+     `{"type": "format_text", "locator_id": 那個元素的 locator_id, "formatting": format[i]}`（`format[i]` 原樣；`locator_id` 用回應裡那個元素的 `locator_id` 欄位，是「頁 ID-元素 ID」整串）。
    - **d.** 看回應附的縮圖：字都在黑框裡、沒有互相疊到、沒有折成兩行、沒有跑出畫面。有問題記下來，不要自己挪。
      **英文版例外**：位置是照 Kim 之後要換的品牌字排的（比現在的預設字窄約一成）。一行有好幾段時，第一段是靠右對齊的固定寬度框（add_text 帶 `width`、format 是 `text_align: "end"`），所以換字型之前：有好幾段的行，行首會比別行偏左一點；同一行第三段以後會稍微貼著前一段。這是正常的，不用回報。整個詞疊在另一個詞上、字折成兩行、或字跑出黑框才算問題。
    - 工具回應裡的 `next_required_action` 會要你比對編輯前後的縮圖：不用另外去抓編輯前的縮圖，照 b、d 兩步檢查就夠了。
