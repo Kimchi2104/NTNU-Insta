@@ -323,7 +323,8 @@ def load_design(paths):
                     regs = e.get("textRegions") or []
                     f = (regs[0].get("formatting") if regs else None) or {}
                     it.update(text="".join(r.get("characters", "") for r in regs).strip(), size=f.get("fontSize"),
-                              color=(f.get("color") or "").lower(), weight=f.get("fontWeight") or "", align=f.get("textAlign") or "start")
+                              color=(f.get("color") or "").lower(), weight=f.get("fontWeight") or "", align=f.get("textAlign") or "start",
+                              font=f.get("fontRef") or "", regs=len(regs))
                 elif it["type"] == "shape":
                     fill = ((e.get("paths") or [{}])[0].get("fill") or {}).get("color") or {}
                     it["fill"] = (fill.get("color") or "").lower()
