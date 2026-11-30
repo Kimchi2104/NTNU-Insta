@@ -15,7 +15,7 @@
    - `status`＝「已排好」的跳過。
    - `status`＝「要排」的有：`page_no`（設計頁號）、`page_id`、`edit1`、`n_text`、`texts`、`format`、`位置`、`提醒`。
 3. 開 transaction：read-design（`design_id`、`open_transaction: true`、`filter: {"fields": ["presenter_notes"], "page_indices": [這一批全部的 page_no]}`）。記下 `transaction_id`。
-   核對每個 `page_no` 的備註第一行裡有 ops 檔的「頁名」（中文版整行就是頁名；英文版是「EN02 p4 頁名 — 6 s to next — …」，頁名在中間）；對不上就停下來回報（頁序被動過，ops 要重算）。
+   核對每個 `page_no` 的備註第一行裡有 ops 檔的「頁名」（中文版整行就是頁名；英文版是「EN02 p4 頁名 — 6 s to next — …」，頁名在中間；那個 p4 是原本中文設計的頁號，跟現在的設計頁號不同是正常的，只比頁名）；頁名對不上就停下來回報（頁序被動過，ops 要重算）。
 4. 每一頁（`status`＝要排）：
    - **a.** edit-design（`transaction_id`、`page_index`＝`page_no`、`finalize: "keep_open"`、`operations`＝`edit1` 整個陣列原樣）。
      `edit1` 的內容是：先刪舊的（卡 12 或卡 07 放的整段字、之前排的字和黑框），再加一個黑框（insert_shape）和 `n_text` 個 add_text。
