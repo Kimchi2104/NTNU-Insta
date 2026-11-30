@@ -175,7 +175,7 @@ def missing_md(zh):
 
 
 # ---------- 英文 ----------
-def en_row(en, zh, date_s, note, zh_rows):
+def en_row(en, zh, date_s, note, zh_rows, canva_col=""):
     v = en_ver(en)
     rev = os.path.exists(P("04_腳本庫", "_審稿", f"{en}_審稿_gemini.md"))
     m = media(zh)
@@ -198,6 +198,12 @@ def en_row(en, zh, date_s, note, zh_rows):
             todos.append(("claude", f"Ⓕ 卡 06｜Sonnet medium｜`英文集號：{en}`"))
         if not encanva:
             todos.append(("you", f"ⒹⒺ 你：中文 ⑨ 後複製 → 「{en} {zhname}」；卡 07｜Sonnet medium｜`英文集號：{en}　Canva 設計名：{en} {zhname}`"))
+        elif "【英文待排版】" in canva_col:              # 卡 07 放好字之後，排成 EN01 的樣子：先排版稿（卡 15）再放（卡 16）
+            title = (m.get("en", {}).get("design_title") or f"{en} {zhname}").strip()
+            if glob.glob(P("05_素材", f"{zh}_*", "_英文版", f"{en}_排版稿.md")):
+                todos.append(("claude", f"卡 16｜Sonnet medium｜`英文集號：{en}　Canva 設計名：{title}`"))
+            else:
+                todos.append(("claude", f"卡 15｜Opus medium｜`英文集號：{en}`"))
         step = "進行中" if todos else "Ⓖ"
         if not todos:
             todos.append(("you", "收尾、發布（手工）"))
@@ -230,8 +236,8 @@ def build():
             continue
         zh[ep] = zh_row(ep, r[i_t], r[i_d], r[i_s])
     h2, rows2 = read_csv(P("06_發布月曆", "節目表_萬國星空_英文版.csv"))
-    i_zh, i_date, i_note = col(h2, "對應中文集"), col(h2, "發布日"), col(h2, "備註")
-    en = [en_row(r[0].strip(), r[i_zh].strip(), r[i_date], r[i_note], zh) for r in rows2 if r[0].startswith("EN")]
+    i_zh, i_date, i_note, i_canva = col(h2, "對應中文集"), col(h2, "發布日"), col(h2, "備註"), col(h2, "英文 Canva")
+    en = [en_row(r[0].strip(), r[i_zh].strip(), r[i_date], r[i_note], zh, r[i_canva]) for r in rows2 if r[0].startswith("EN")]
     pair_card05(en)
     return zh, en
 
