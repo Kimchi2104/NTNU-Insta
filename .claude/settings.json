@@ -39,7 +39,19 @@
       "mcp__Claude_Code_Remote__get_session",
       "mcp__claude-code-remote__get_session",
       "mcp__Claude_Code_Remote__create_session",
-      "mcp__claude-code-remote__create_session"
+      "mcp__claude-code-remote__create_session",
+      "mcp__dd19905b-a908-45b2-bd58-ade674963b6c__read-design",
+      "mcp__dd19905b-a908-45b2-bd58-ade674963b6c__edit-design",
+      "mcp__dd19905b-a908-45b2-bd58-ade674963b6c__search-designs",
+      "mcp__dd19905b-a908-45b2-bd58-ade674963b6c__search-folders",
+      "mcp__dd19905b-a908-45b2-bd58-ade674963b6c__list-folder-items",
+      "mcp__dd19905b-a908-45b2-bd58-ade674963b6c__get-assets",
+      "mcp__dd19905b-a908-45b2-bd58-ade674963b6c__upload-asset-from-url",
+      "mcp__dd19905b-a908-45b2-bd58-ade674963b6c__export-design",
+      "mcp__dd19905b-a908-45b2-bd58-ade674963b6c__copy-design",
+      "mcp__bf7c680d-5fdc-5ef4-b4a0-abadb619bf0a__set_session_title",
+      "mcp__bf7c680d-5fdc-5ef4-b4a0-abadb619bf0a__get_session",
+      "mcp__bf7c680d-5fdc-5ef4-b4a0-abadb619bf0a__create_session"
     ]
   }
 }

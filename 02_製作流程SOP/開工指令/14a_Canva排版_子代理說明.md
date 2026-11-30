@@ -10,7 +10,7 @@
 - 一頁做完再做下一頁。不要自己挪位置、改字級、改顏色。
 
 ## 步驟
-1. ToolSearch 載入 `mcp__Canva__read-design`、`mcp__Canva__edit-design`。
+1. 用 ToolSearch 查 `read-design` 和 `edit-design`，載入 Canva 連接器的這兩個工具。工具的完整名字每個對話不一樣（`mcp__Canva__edit-design`，或中間是一串 ID 的 `mcp__dd19905b-…__edit-design`），用查到的那個。
 2. 每個鏡號 `cat` 一次 `05_素材/{集}_…/_v4大畫布/_卡14進度/ops/{鏡號}.json`（檔名只有鏡號，例 `05.json`、`06.json`）。`pages` 每一筆是一頁：
    - `status`＝「已排好」的跳過。
    - `status`＝「要排」的有：`page_no`（設計頁號）、`page_id`、`edit1`、`n_text`、`texts`、`format`、`位置`、`提醒`。
