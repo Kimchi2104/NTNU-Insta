@@ -25,13 +25,16 @@
       每一頁找到沒有、能不能排（找得到卡 07 放的那兩塊字才排；已經有黑框＝手排過，跳過）
   python3 gen_typeset_en.py EN02 --build 設計檔… [--thumbs 頁號=縮圖.png …]
       每一頁要送的 ops 寫到 _英文版/_卡16進度/ops/b1.json、b2.json…（一批最多 6 頁，子代理照
-      開工指令/14a_Canva排版_子代理說明.md 送）。有縮圖才看得到星座連線。已經排對的頁不再出 ops
+      開工指令/14a_Canva排版_子代理說明.md 送）。有縮圖才看得到星座連線。已經排對的頁不再出 ops；
+      加 --redo＝已經排好（還沒換字型）的頁也重排一次
   python3 gen_typeset_en.py EN02 --verify 設計檔…
       放完之後逐頁核對每個詞的字、粗細、顏色
 
 字寬：連接器加的字是預設字型，字寬跟 Arial 一樣（量過，這裡用 Liberation Sans 算，不算 kerning）。
-Kim 之後會按「全部變更」換成品牌字，品牌字窄約 9–11%（F、F_BOLD；數字反而寬一點）。位置照品牌字的寬度排：
-換字型之前，同一行裡後面的詞會跟前面的字稍微疊到，換了就對。
+Kim 之後會按「全部變更」換成品牌字，品牌字窄約 9–11%（F、F_BOLD；數字反而寬一點）。
+一行有好幾段（一般字＋關鍵詞）時：第一段放在靠右對齊的固定寬度框裡，字尾釘在它跟第二段的交界，
+所以這個交界在兩種字型下都剛好；第二段以後照品牌字的寬度接。換字型之前，行首會比別行偏左一點、
+第三段以後會稍微貼著前一段，換了就對。
 """
 import csv, glob, json, math, os, re, shutil, sys
 
@@ -53,7 +56,8 @@ PANEL = dict(radius=51, opacity=0.75, color="#000000", min_w=420, max_w=995, lef
 PAD_X, PAD_Y, HEAD_GAP = 40, 46, 30      # 框內左右、上下留白；標題與內文之間
 TOP_Y, BOTTOM_Y = 150, 1780              # 框在上方時的上緣；在下方時的下緣（EN01：140–167、1773–1812）
 INDENT = 1.6                             # 縮排一階＝幾個內文字級
-PREFIX_MAX = 10.0                        # 同一行裡，關鍵詞前面的字最寬幾個字級（再寬，換字型後間距會看得出不準）
+MID_MAX = 9.0                            # 同一行裡，第一段與某個詞之間夾的字最寬幾個字級（第一段的字尾是釘住的；
+                                         # 後面每個交界都靠字寬估，夾得越長，換字型前後越對不準）
 DEFAULT_FONT = "YACgEZ1cb1Q,0"           # 連接器加的字的 fontRef
 LS = "/usr/share/fonts/truetype/liberation/LiberationSans-{}.ttf"
 SEG = re.compile(r"\{([^{}|]+)\|([a-z]+)(\*?)\}")
@@ -178,10 +182,17 @@ def compose(sec, hs, bs):
             if s["space"] and i:
                 x += brand(" ", size, bold)
             w = measure(s["text"], size, bold)
-            items.append(dict(text=s["text"], color=PALETTE[s["color"]], bold=bold, size=size, lh=lh, x=x, y=y, w=w,
-                              wb=brand(s["text"], size, bold), kind=ln["kind"]))
-            right = max(right, x + w)
-            x += items[-1]["wb"]
+            it = dict(text=s["text"], color=PALETTE[s["color"]], bold=bold, size=size, lh=lh, x=x, y=y, w=w,
+                      wb=brand(s["text"], size, bold), kind=ln["kind"], box=None)
+            if i == 0 and len(ln["segs"]) > 1:
+                # 一行有好幾段：第一段放進一個「靠右對齊」的固定寬度文字框，右緣釘在它跟第二段的交界。
+                # 這樣不管是預設字還是品牌字，第一段的字尾都剛好接著第二段；只有行首會跟著字寬略為左右移
+                it["box"] = math.ceil(w * 1.12 + 20)
+                right = max(right, x + it["wb"])
+            else:
+                right = max(right, x + w)
+            items.append(it)
+            x += it["wb"]
         y += size * lh
         prev = ln["kind"]
     return items, right, y
@@ -227,7 +238,8 @@ def layout(sec, hint, busy=(), smap=None):
     where = ("上" if y <= TOP_Y + 5 else "下" if y >= BOTTOM_Y - H - 5 else "中") + \
         ("・靠左" if x <= PANEL["left"] + 1 else "・靠右" if x >= PANEL["right"] - W - 1 else "・置中")
     panel = dict(left=round(x, 1), top=round(y, 1), width=round(W, 1), height=round(H, 1))
-    out = [dict(it, left=round(x + PAD_X + it["x"], 1), top=round(y + PAD_Y + it["y"], 1)) for it in items]
+    out = [dict(it, vleft=round(x + PAD_X + it["x"], 1), top=round(y + PAD_Y + it["y"], 1),
+                left=round(x + PAD_X + it["x"] + (it["wb"] - it["box"] if it["box"] else 0), 1)) for it in items]
     warns = []
     for b, sm in group:
         cov, names = G._cover((x, y, W, H), b)
@@ -250,9 +262,12 @@ def page_ops(panel, items, pid):
             "opacity": PANEL["opacity"], "corner_rounding": PANEL["radius"], "stroke_weight": 0}]
     fmt = []
     for it in items:
-        add.append({"type": "add_text", "page_id": pid, "text": it["text"], "left": it["left"], "top": it["top"]})
+        op = {"type": "add_text", "page_id": pid, "text": it["text"], "left": it["left"], "top": it["top"]}
+        if it["box"]:
+            op["width"] = it["box"]                           # 固定寬度的框，字靠右：右緣＝跟下一段的交界
+        add.append(op)
         fmt.append({"font_size": it["size"], "color": it["color"], "font_weight": "bold" if it["bold"] else "normal",
-                    "text_align": "start", "line_height": it["lh"]})
+                    "text_align": "end" if it["box"] else "start", "line_height": it["lh"]})
     return add, fmt
 
 
@@ -289,6 +304,15 @@ def sort_page(page, sec, row):
             r["panels"].append(e)
         elif e["type"] == "shape" and e["top"] + e["height"] > 250 and e["top"] < 1700 and e["width"] < 1081:
             r["busy"].append(e)                                              # 標籤底框之類
+    # 排版稿的某一行剛好跟卡 07 那一塊字一模一樣（例：只有一行的標題）：字一樣、樣式也可能一樣，
+    # 靠位置分——在黑框裡的是這張卡放的，在外面的是卡 07 的
+    if r["panels"] and r["ours"]:
+        for e in r["old"][:]:
+            cx, cy = e["left"] + e["width"] / 2, e["top"] + e["height"] / 2
+            if e["text"] in segs and any(p["left"] <= cx <= p["left"] + p["width"] and p["top"] <= cy <= p["top"] + p["height"]
+                                         for p in r["panels"]):
+                r["old"].remove(e)
+                r["ours"].append(e)
     return r
 
 
@@ -389,13 +413,17 @@ def cmd_scan(en, d, secs, pages):
     return 0
 
 
-def cmd_build(en, d, secs, pages, thumbs):
+def cmd_build(en, d, secs, pages, thumbs, redo=False):
     out_dir = os.path.join(d, "_卡16進度", "ops")
     if os.path.isdir(out_dir):
         shutil.rmtree(out_dir)
     os.makedirs(out_dir)
     recs, done = [], 0
     sv = survey(en, d, secs, pages)
+    if redo:
+        for st in sv:
+            if st["status"] == "已排好":
+                st["status"], st["todo"] = "重排（--redo）", "排"
     groups = []                                               # 連續幾頁同一段字（同上）且都要排 → 一起選位置
     for st in sv:
         if st["todo"] and st["sec"].get("same") and groups and groups[-1][-1] is prev and prev["todo"]:
@@ -484,12 +512,14 @@ def cmd_check(en, d, secs):
             if not ln:
                 continue
             size = bs if ln["kind"] == "body" else hs
-            x = 0.0
+            mid = 0.0
             for i, s in enumerate(ln["segs"]):
-                if s["kw"] and x > PREFIX_MAX * size:
-                    print(f"✗ 「{sec['title']}」關鍵詞「{s['text']}」前面的字太長（{x / size:.1f} 個字級，上限 {PREFIX_MAX:g}）：把關鍵詞移到下一行開頭（可用「> 」縮排）")
+                if i >= 2 and mid > MID_MAX * size:
+                    print(f"✗ 「{sec['title']}」這一行太多段了：「{s['text']}」前面夾了 {mid / size:.1f} 個字級的字（上限 {MID_MAX:g}）。從這裡換行（可用「> 」縮排）")
                     bad += 1
-                x += measure(s["text"], size, s["bold"] or ln["kind"] == "head") + (measure(" ", size) if i else 0)
+                    break
+                if i >= 1:
+                    mid += measure(s["text"], size, s["bold"] or ln["kind"] == "head") + measure(" ", size)
         fit = next((t[0] for t in TIERS if compose(sec, t[1], t[2])[1] + 2 * PAD_X <= PANEL["max_w"]), "—")
         n = sum(1 for ln in sec["lines"] if ln)
         if n > 8:
@@ -532,7 +562,7 @@ def preview(en, d, secs):
             tile = Image.new("RGBA", (w, h), (0, 0, 0, 0))
             ImageDraw.Draw(tile).text((0, it["size"] * (it["lh"] - 1) / 2), it["text"], font=f, fill=it["color"])
             tile = tile.resize((max(1, int(w * it["wb"] / max(it["w"], 1))), h))
-            im.paste(tile, (int(it["left"]), int(it["top"])), tile)
+            im.paste(tile, (int(it["vleft"]), int(it["top"])), tile)
         foot, has_cjk = _font(30, cjk=True)
         dr.text((30, 1860), f"{en}｜{sec['title']}｜{where}" if has_cjk else f"{en} #{len(thumbs) + 1}", font=foot, fill="#9aa3c7")
         thumbs.append(im.resize((270, 480)))
@@ -577,7 +607,7 @@ def main():
                     if not os.path.exists(p):
                         raise SystemExit(f"找不到縮圖檔：{p}")
                     given[int(no)] = p
-            return cmd_build(en, d, secs, pages, load_thumbs(d, pages, given))
+            return cmd_build(en, d, secs, pages, load_thumbs(d, pages, given), "--redo" in a)
     bad = cmd_check(en, d, secs)
     if "--preview" in a and not bad:
         path, n = preview(en, d, secs)
