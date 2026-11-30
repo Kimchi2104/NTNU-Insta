@@ -367,6 +367,8 @@ def sort_page(page, shot, ctx):
                 r["block"].append(e)
             else:
                 r["other"].append(e)
+        elif e["type"] == "shape" and e.get("fill") == "#000000" and e["opacity"] >= 0.99 and e["width"] >= 1500 and e["top"] >= 1500:
+            continue    # 北盤頁山下面那塊不透明黑色地面（模板的一部分），不是手排的東西
         elif e["type"] == "shape" and e.get("fill") == "#000000" and 0.5 <= e["opacity"] <= 0.9 and e["width"] >= 300:
             r["panels"].append(e)
         else:
